@@ -1,0 +1,2304 @@
+{
+ "marca": "dynamis",
+ "mes": "2026-11",
+ "extraido": "2026-12-02T12:53:05+00:00",
+ "version_api": "v23.0",
+ "facebook": [
+  {
+   "id": "1149874128203287",
+   "nombre": "Dynamisneumaticos",
+   "perfil": {
+    "name": "Dynamisneumaticos",
+    "fan_count": 11,
+    "followers_count": 11,
+    "link": "https://www.facebook.com/1149874128203287",
+    "id": "1149874128203287"
+   },
+   "estadisticas": {
+    "page_follows": [
+     {
+      "name": "page_follows",
+      "period": "day",
+      "values": [
+       {
+        "value": 10,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 10,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 10,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": "Lifetime Total Follows",
+      "description": "Lifetime: The number of followers of your Facebook Page or profile. This is calculated as the number of follows minus the number of unfollows over the lifetime of your Facebook Page or profile. ",
+      "id": "1149874128203287/insights/page_follows/day"
+     }
+    ],
+    "page_daily_follows_unique": [
+     {
+      "name": "page_daily_follows_unique",
+      "period": "day",
+      "values": [
+       {
+        "value": 0,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": "Daily New Follows",
+      "description": "Daily: The number of Meta Accounts that followed your Page in the selected time period. This metric is estimated (Unique Users)",
+      "id": "1149874128203287/insights/page_daily_follows_unique/day"
+     }
+    ],
+    "page_daily_unfollows_unique": [
+     {
+      "name": "page_daily_unfollows_unique",
+      "period": "day",
+      "values": [
+       {
+        "value": 0,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": "Daily New Unfollows",
+      "description": "Daily: The number of Meta Accounts that unfollowed your Page in the selected time period. This metric is estimated. (Unique Users)",
+      "id": "1149874128203287/insights/page_daily_unfollows_unique/day"
+     }
+    ],
+    "page_media_view": [
+     {
+      "name": "page_media_view",
+      "period": "day",
+      "values": [
+       {
+        "value": 11,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 7,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 3,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 5,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 244,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 21,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 3,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 4,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 219,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 212,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 232,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": "Visualizaciones de Facebook",
+      "description": "Número de veces que se mostró en la pantalla de una persona contenido de tu página, incluidas publicaciones, historias, anuncios y otros contenidos.",
+      "id": "1149874128203287/insights/page_media_view/day"
+     }
+    ],
+    "page_total_media_view_unique": [
+     {
+      "name": "page_total_media_view_unique",
+      "period": "day",
+      "values": [
+       {
+        "value": 10,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 3,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 3,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 3,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 214,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 19,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 205,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 197,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 209,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": null,
+      "description": "Número total de espectadores únicos de contenido multimedia de una página de Facebook",
+      "id": "1149874128203287/insights/page_total_media_view_unique/day"
+     }
+    ],
+    "page_post_engagements": [
+     {
+      "name": "page_post_engagements",
+      "period": "day",
+      "values": [
+       {
+        "value": 0,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": "Daily Post Engagements",
+      "description": "Daily: The number of times people have engaged with your posts through like, comments and shares and more.",
+      "id": "1149874128203287/insights/page_post_engagements/day"
+     }
+    ],
+    "page_views_total": [
+     {
+      "name": "page_views_total",
+      "period": "day",
+      "values": [
+       {
+        "value": 0,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 3,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": "Daily Total views count per Page",
+      "description": "Daily: Total views count per Page",
+      "id": "1149874128203287/insights/page_views_total/day"
+     }
+    ]
+   },
+   "publicaciones": [
+    {
+     "id": "1149874128203287_122127055041316092",
+     "created_time": "2026-11-27T23:40:08+0000",
+     "message": "☀️ ¡Que las vacaciones no te agarren desprevenido!\n\nEntre las fiestas, los regalos y los planes de fin de año, hay algo que también merece un lugar en tu planificación: el estado de tus cubiertas.\n\nSi ya necesitan un cambio, este es el momento de anticiparte. Evitá sumar un gasto a último momento y prepará tu vehículo para salir a la ruta con tranquilidad. 🚗\n\nEn Dynamis te ayudamos a encontrar las cubiertas que necesitás para que cuando llegue el momento de viajar, ¡solo tengas que disfrutar!\n\nAnticipate hoy. Viajá tranquilo mañana.",
+     "permalink_url": "https://www.facebook.com/reel/1175298851857427/",
+     "status_type": "added_video",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 0,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 225
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "1149874128203287_122127055041316092/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 0
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "1149874128203287_122127055041316092/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {}
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "1149874128203287_122127055041316092/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "1149874128203287_122126942685316092",
+     "created_time": "2026-11-26T22:10:21+0000",
+     "message": "🤖 ¿Ya conocías a Jonhy?\n\nEs el nuevo integrante de Dynamis y está siempre listo para darte una mano.\n\n¿Tenés dudas sobre nuestros productos o querés hacer una consulta?\n\n Jonhy te responde los mensajes y te ayuda a encontrar lo que buscás.\n\nNo necesita café, no se toma francos y siempre está conectado. 😉\n\n¡Escribinos y conocelo!",
+     "permalink_url": "https://www.facebook.com/reel/1168802368899021/",
+     "status_type": "added_video",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 0,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 216
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "1149874128203287_122126942685316092/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 0
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "1149874128203287_122126942685316092/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {
+           "like": 1
+          }
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "1149874128203287_122126942685316092/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "1149874128203287_122126212839316092",
+     "created_time": "2026-11-20T18:40:08+0000",
+     "message": "🛞 Para los grandes desafíos, necesitás cubiertas a la altura.\n\nLas cubiertas Grandtrek AT25 de Dunlop combinan tecnología, seguridad y confort para acompañar cada recorrido con el rendimiento que necesitás.\n\nElegidas como equipo original por grandes fabricantes, son sinónimo de confianza y desempeño desde el primer kilómetro.\n\n📍 Conseguí las tuyas en Dynamis Neumáticos.\n\n📲 Consultas y pedidos por WhatsApp: 2954 548241\n\nGRANDTREK AT25. Tecnología que está a la altura de cada desafío. 🟡",
+     "permalink_url": "https://www.facebook.com/reel/1156440640478703/",
+     "status_type": "added_video",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 0,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 221
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "1149874128203287_122126212839316092/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 0
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "1149874128203287_122126212839316092/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {}
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "1149874128203287_122126212839316092/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "1149874128203287_122125686969316092",
+     "created_time": "2026-11-15T21:30:13+0000",
+     "message": "🛞 ¡Renová tus 4 neumáticos y preparate para seguir sumando kilómetros!\n\nEn Dynamis Neumáticos te ayudamos a encontrar las opciones ideales para tu vehículo.\n\n🚗 Consultanos por precios y disponibilidad.\n\n📲 2954 548241\n📍 Santa Rosa, La Pampa.\n\nDYNAMIS NEUMÁTICOS",
+     "permalink_url": "https://www.facebook.com/122120983425316092/posts/122125686969316092",
+     "status_type": "added_photos",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 0,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 3
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "1149874128203287_122125686969316092/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 0
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "1149874128203287_122125686969316092/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {}
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "1149874128203287_122125686969316092/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "1149874128203287_122125214745316092",
+     "created_time": "2026-11-11T22:22:36+0000",
+     "message": "👀 ¿Alguna vez te preguntaste para qué sirve el punto amarillo de los neumáticos?\nNo está de adorno: es una referencia importante al momento del montaje y balanceo, ya que indica el punto más liviano de la cubierta.\n¡Los detalles también hacen la diferencia! \n¿Ya conocías este dato? Te leemos en los comentarios. �",
+     "permalink_url": "https://www.facebook.com/reel/1477398694329834/",
+     "status_type": "added_video",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 1,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 258
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "1149874128203287_122125214745316092/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 0
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "1149874128203287_122125214745316092/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {
+           "like": 1
+          }
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "1149874128203287_122125214745316092/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "1149874128203287_122124690891316092",
+     "created_time": "2026-11-07T20:41:02+0000",
+     "message": "¿Mito o realidad? ¡Es un mito! 🤔\n\nPodés tener los mejores frenos, pero si tus neumáticos no están en condiciones, la seguridad al volante se ve comprometida.\n\nEspecialmente cuando llueve, el dibujo de las cubiertas es clave para evacuar el agua y mantener la adherencia al asfalto.\n\nNo dejes que la lluvia te sorprenda. Revisá tus neumáticos y viajá seguro.\n\n📲 Consultanos al 2954 548241.\n📍 Dynamis Neumáticos | Santa Rosa, La Pampa.\n\nViajá seguro. Viajá con Dynamis.",
+     "permalink_url": "https://www.facebook.com/122120983425316092/posts/122124690891316092",
+     "status_type": "added_photos",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 0,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 9
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "1149874128203287_122124690891316092/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 0
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "1149874128203287_122124690891316092/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {}
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "1149874128203287_122124690891316092/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "1149874128203287_122124321963316092",
+     "created_time": "2026-11-05T03:00:07+0000",
+     "message": "Tus neumáticos también necesitan cuidados. 🚗\n\nHay hábitos que parecen pequeños, pero hacen una gran diferencia en la vida útil de tus cubiertas.\n\nEn este carrusel te contamos 4 errores frecuentes que podés evitar para cuidar tus neumáticos, mejorar su rendimiento y viajar más seguro.\n\nGuardá este post para tenerlo presente. \n\n📍 Dynamis Neumáticos | Santa Rosa, La Pampa.\n📲 2954 548241",
+     "permalink_url": "https://www.facebook.com/122120983425316092/posts/122124321963316092",
+     "status_type": "added_photos",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 0,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 7
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "1149874128203287_122124321963316092/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 0
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "1149874128203287_122124321963316092/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {}
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "1149874128203287_122124321963316092/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "1149874128203287_122123930691316092",
+     "created_time": "2026-11-01T23:40:13+0000",
+     "message": "🚙 DUNLOP GRANDTREK AT25\n\nUn neumático pensado para acompañarte en cada camino.\n\nCon un diseño que ofrece buen desempeño en ciudad, ruta y caminos de ripio, el Grandtrek AT25 combina confort, seguridad y durabilidad para que disfrutes cada viaje.\n\n✔️ Mayor confort de marcha.\n✔️ Buen drenaje en superficies mojadas.\n✔️ Desgaste parejo y mayor vida útil.\n\n📲 Consultanos por precio y disponibilidad.\n📞 2954 548241\n\n📍 Dynamis Neumáticos | Santa Rosa, La Pampa.",
+     "permalink_url": "https://www.facebook.com/122120983425316092/posts/122123930691316092",
+     "status_type": "added_photos",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 0,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 7
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "1149874128203287_122123930691316092/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 0
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "1149874128203287_122123930691316092/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {}
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "1149874128203287_122123930691316092/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "instagram": [
+  {
+   "id": "17841411155656506",
+   "perfil": {
+    "id": "17841411155656506",
+    "followers_count": 121,
+    "follows_count": 61,
+    "media_count": 40,
+    "username": "dynamisneumaticos"
+   },
+   "estadisticas": {
+    "reach": [
+     {
+      "id": "17841411155656506/insights/reach/day",
+      "name": "reach",
+      "period": "day",
+      "title": "Cuentas alcanzadas",
+      "description": "Número de cuentas únicas que vieron tu contenido al menos una vez, incluido el de los anuncios. El contenido incluye publicaciones, historias, reels, videos y videos en vivo. El alcance es diferente de las impresiones, que pueden incluir varias visualizaciones del contenido por parte de las mismas cuentas. Esta métrica es una estimación y está en desarrollo.",
+      "total_value": {
+       "value": 636
+      },
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "views": [
+     {
+      "id": "17841411155656506/insights/views/day",
+      "name": "views",
+      "period": "day",
+      "title": "Visualizaciones",
+      "description": "Número de veces que se vio o se mostró tu contenido, incluidos reels, publicaciones e historias.",
+      "total_value": {
+       "value": 2005
+      },
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "total_interactions": [
+     {
+      "id": "17841411155656506/insights/total_interactions/day",
+      "name": "total_interactions",
+      "period": "day",
+      "title": "Interacciones con el contenido",
+      "description": "Número total de interacciones con tus publicaciones, historias, reels, videos y videos en vivo, incluidas las interacciones con contenido promocionado.",
+      "total_value": {
+       "value": 68
+      },
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "accounts_engaged": [
+     {
+      "id": "17841411155656506/insights/accounts_engaged/day",
+      "name": "accounts_engaged",
+      "period": "day",
+      "title": "Cuentas que interactuaron",
+      "description": "Número de cuentas que interactuaron con tu contenido, incluido el de los anuncios. El contenido incluye publicaciones, historias, reels, videos y videos en vivo. Las interacciones pueden incluir acciones como Me gusta, comentarios, respuestas o veces que se guardó o compartió el contenido. Estas métricas son una estimación y están en desarrollo.",
+      "total_value": {
+       "value": 39
+      },
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "likes": [
+     {
+      "id": "17841411155656506/insights/likes/day",
+      "name": "likes",
+      "period": "day",
+      "title": "Me gusta",
+      "description": "Número de Me gusta en tus publicaciones, reels y videos.",
+      "total_value": {
+       "value": 63
+      },
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "comments": [
+     {
+      "id": "17841411155656506/insights/comments/day",
+      "name": "comments",
+      "period": "day",
+      "title": "Comentarios",
+      "description": "Número de comentarios en tus publicaciones, reels, videos y videos en vivo.",
+      "total_value": {
+       "value": 4
+      },
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "shares": [
+     {
+      "id": "17841411155656506/insights/shares/day",
+      "name": "shares",
+      "period": "day",
+      "title": "Veces que se compartió",
+      "description": "Número de veces que se compartieron tus publicaciones, historias, reels, videos y videos en vivo.",
+      "total_value": {
+       "value": 0
+      },
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "saves": [
+     {
+      "id": "17841411155656506/insights/saves/day",
+      "name": "saves",
+      "period": "day",
+      "title": "Veces que se guardó",
+      "description": "Número de veces que se guardaron tus publicaciones, reels y videos.",
+      "total_value": {
+       "value": 0
+      },
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "profile_links_taps": [
+     {
+      "id": "17841411155656506/insights/profile_links_taps/day",
+      "name": "profile_links_taps",
+      "period": "day",
+      "title": "Toques en los enlaces del perfil",
+      "description": "Número de toques en la dirección del negocio y el botón de llamada a la acción, de correo electrónico y de texto.",
+      "total_value": {
+       "value": 0
+      },
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "follows_and_unfollows": [
+     {
+      "id": "17841411155656506/insights/follows_and_unfollows/day",
+      "name": "follows_and_unfollows",
+      "period": "day",
+      "title": "Seguidores y personas que dejaron de seguirte",
+      "description": "Número de cuentas que empezaron a seguirte y el número de cuentas que dejaron de seguirte o que abandonaron Instagram en el período que seleccionaste.",
+      "total_value": {
+       "breakdowns": [
+        {
+         "dimension_keys": [
+          "follow_type"
+         ],
+         "results": [
+          {
+           "dimension_values": [
+            "FOLLOWER"
+           ],
+           "value": 4
+          },
+          {
+           "dimension_values": [
+            "NON_FOLLOWER"
+           ],
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ]
+   },
+   "publicaciones": [
+    {
+     "id": "17919349092544339",
+     "caption": "☀️ ¡Que las vacaciones no te agarren desprevenido!\n\nEntre las fiestas, los regalos y los planes de fin de año, hay algo que también merece un lugar en tu planificación: el estado de tus cubiertas.\n\nSi ya necesitan un cambio, este es el momento de anticiparte. Evitá sumar un gasto a último momento y prepará tu vehículo para salir a la ruta con tranquilidad. 🚗\n\nEn Dynamis te ayudamos a encontrar las cubiertas que necesitás para que cuando llegue el momento de viajar, ¡solo tengas que disfrutar!\n\nAnticipate hoy. Viajá tranquilo mañana.",
+     "comments_count": 0,
+     "like_count": 14,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgQ4VJUBnzI/",
+     "timestamp": "2026-11-27T23:39:58+0000",
+     "estadisticas": {
+      "reach": [
+       {
+        "id": "17919349092544339/insights/reach/lifetime",
+        "name": "reach",
+        "period": "lifetime",
+        "title": "Cuentas alcanzadas",
+        "description": "Número de cuentas únicas que vieron este reel al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias reproducciones de los reels por parte de las mismas cuentas. Esta métrica es una estimación.",
+        "values": [
+         {
+          "value": 253
+         }
+        ]
+       }
+      ],
+      "views": [
+       {
+        "id": "17919349092544339/insights/views/lifetime",
+        "name": "views",
+        "period": "lifetime",
+        "title": "Reproducciones",
+        "description": "Número de veces que se reprodujeron o se mostraron tus reels.",
+        "values": [
+         {
+          "value": 375
+         }
+        ]
+       }
+      ],
+      "saved": [
+       {
+        "id": "17919349092544339/insights/saved/lifetime",
+        "name": "saved",
+        "period": "lifetime",
+        "title": "Veces que se guardó",
+        "description": "Número de veces que se guardó tu reel.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "shares": [
+       {
+        "id": "17919349092544339/insights/shares/lifetime",
+        "name": "shares",
+        "period": "lifetime",
+        "title": "Veces compartido",
+        "description": "Número de veces que se compartió tu reel.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "total_interactions": [
+       {
+        "id": "17919349092544339/insights/total_interactions/lifetime",
+        "name": "total_interactions",
+        "period": "lifetime",
+        "title": "Interacciones con reels",
+        "description": "Número de Me gusta y comentarios en tus reels, y las veces que se guardaron y compartieron, menos el número de veces que las personas indicaron que ya no les gustan, los eliminaron de los elementos guardados o borraron comentarios.",
+        "values": [
+         {
+          "value": 14
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "18144124246623968",
+     "caption": "🤖 ¿Ya conocías a Jonhy?\n\nEs el nuevo integrante de Dynamis y está siempre listo para darte una mano.\n\n¿Tenés dudas sobre nuestros productos o querés hacer una consulta?\n\n Jonhy te responde los mensajes y te ayuda a encontrar lo que buscás.\n\nNo necesita café, no se toma francos y siempre está conectado. 😉\n\n¡Escribinos y conocelo!",
+     "comments_count": 0,
+     "like_count": 6,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgOJZAPNlGp/",
+     "timestamp": "2026-11-26T22:10:06+0000",
+     "estadisticas": {
+      "reach": [
+       {
+        "id": "18144124246623968/insights/reach/lifetime",
+        "name": "reach",
+        "period": "lifetime",
+        "title": "Cuentas alcanzadas",
+        "description": "Número de cuentas únicas que vieron este reel al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias reproducciones de los reels por parte de las mismas cuentas. Esta métrica es una estimación.",
+        "values": [
+         {
+          "value": 27
+         }
+        ]
+       }
+      ],
+      "views": [
+       {
+        "id": "18144124246623968/insights/views/lifetime",
+        "name": "views",
+        "period": "lifetime",
+        "title": "Reproducciones",
+        "description": "Número de veces que se reprodujeron o se mostraron tus reels.",
+        "values": [
+         {
+          "value": 45
+         }
+        ]
+       }
+      ],
+      "saved": [
+       {
+        "id": "18144124246623968/insights/saved/lifetime",
+        "name": "saved",
+        "period": "lifetime",
+        "title": "Veces que se guardó",
+        "description": "Número de veces que se guardó tu reel.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "shares": [
+       {
+        "id": "18144124246623968/insights/shares/lifetime",
+        "name": "shares",
+        "period": "lifetime",
+        "title": "Veces compartido",
+        "description": "Número de veces que se compartió tu reel.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "total_interactions": [
+       {
+        "id": "18144124246623968/insights/total_interactions/lifetime",
+        "name": "total_interactions",
+        "period": "lifetime",
+        "title": "Interacciones con reels",
+        "description": "Número de Me gusta y comentarios en tus reels, y las veces que se guardaron y compartieron, menos el número de veces que las personas indicaron que ya no les gustan, los eliminaron de los elementos guardados o borraron comentarios.",
+        "values": [
+         {
+          "value": 6
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "17994166544861402",
+     "caption": "🛞 Para los grandes desafíos, necesitás cubiertas a la altura.\n\nLas cubiertas Grandtrek AT25 de Dunlop combinan tecnología, seguridad y confort para acompañar cada recorrido con el rendimiento que necesitás.\n\nElegidas como equipo original por grandes fabricantes, son sinónimo de confianza y desempeño desde el primer kilómetro.\n\n📍 Conseguí las tuyas en Dynamis Neumáticos.\n\n📲 Consultas y pedidos por WhatsApp: 2954 548241\n\nGRANDTREK AT25. Tecnología que está a la altura de cada desafío. 🟡",
+     "comments_count": 0,
+     "like_count": 3,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Df-UeIsuh2-/",
+     "timestamp": "2026-11-20T18:40:00+0000",
+     "estadisticas": {
+      "reach": [
+       {
+        "id": "17994166544861402/insights/reach/lifetime",
+        "name": "reach",
+        "period": "lifetime",
+        "title": "Cuentas alcanzadas",
+        "description": "Número de cuentas únicas que vieron este reel al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias reproducciones de los reels por parte de las mismas cuentas. Esta métrica es una estimación.",
+        "values": [
+         {
+          "value": 34
+         }
+        ]
+       }
+      ],
+      "views": [
+       {
+        "id": "17994166544861402/insights/views/lifetime",
+        "name": "views",
+        "period": "lifetime",
+        "title": "Reproducciones",
+        "description": "Número de veces que se reprodujeron o se mostraron tus reels.",
+        "values": [
+         {
+          "value": 71
+         }
+        ]
+       }
+      ],
+      "saved": [
+       {
+        "id": "17994166544861402/insights/saved/lifetime",
+        "name": "saved",
+        "period": "lifetime",
+        "title": "Veces que se guardó",
+        "description": "Número de veces que se guardó tu reel.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "shares": [
+       {
+        "id": "17994166544861402/insights/shares/lifetime",
+        "name": "shares",
+        "period": "lifetime",
+        "title": "Veces compartido",
+        "description": "Número de veces que se compartió tu reel.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "total_interactions": [
+       {
+        "id": "17994166544861402/insights/total_interactions/lifetime",
+        "name": "total_interactions",
+        "period": "lifetime",
+        "title": "Interacciones con reels",
+        "description": "Número de Me gusta y comentarios en tus reels, y las veces que se guardaron y compartieron, menos el número de veces que las personas indicaron que ya no les gustan, los eliminaron de los elementos guardados o borraron comentarios.",
+        "values": [
+         {
+          "value": 3
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "18119748014081865",
+     "caption": "🛞 ¡Renová tus 4 neumáticos y preparate para seguir sumando kilómetros!\n\nEn Dynamis Neumáticos te ayudamos a encontrar las opciones ideales para tu vehículo.\n\n🚗 Consultanos por precios y disponibilidad.\n\n📲 2954 548241\n📍 Santa Rosa, La Pampa.\n\nDYNAMIS NEUMÁTICOS",
+     "comments_count": 0,
+     "like_count": 2,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dfxv-zmOZWs/",
+     "timestamp": "2026-11-15T21:30:08+0000",
+     "estadisticas": {
+      "reach": [
+       {
+        "id": "18119748014081865/insights/reach/lifetime",
+        "name": "reach",
+        "period": "lifetime",
+        "title": "Cuentas alcanzadas",
+        "description": "Número de cuentas únicas que vieron esta publicación al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias visualizaciones de tu publicación por parte de las mismas cuentas. Esta métrica es una estimación.",
+        "values": [
+         {
+          "value": 41
+         }
+        ]
+       }
+      ],
+      "views": [
+       {
+        "id": "18119748014081865/insights/views/lifetime",
+        "name": "views",
+        "period": "lifetime",
+        "title": "Visualizaciones",
+        "description": "Número de veces que se vio o se mostró tu publicación.",
+        "values": [
+         {
+          "value": 83
+         }
+        ]
+       }
+      ],
+      "saved": [
+       {
+        "id": "18119748014081865/insights/saved/lifetime",
+        "name": "saved",
+        "period": "lifetime",
+        "title": "Veces que se guardó",
+        "description": "Número de veces que se guardó tu publicación.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "shares": [
+       {
+        "id": "18119748014081865/insights/shares/lifetime",
+        "name": "shares",
+        "period": "lifetime",
+        "title": "Veces compartido",
+        "description": "Número de veces que se compartió tu publicación.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "total_interactions": [
+       {
+        "id": "18119748014081865/insights/total_interactions/lifetime",
+        "name": "total_interactions",
+        "period": "lifetime",
+        "title": "Interacciones con la publicación",
+        "description": "Número de Me gusta y comentarios en tu publicación, y las veces que se guardó o compartió, menos el número de veces que las personas indicaron que ya no les gusta, la eliminaron de los elementos guardados o borraron comentarios.",
+        "values": [
+         {
+          "value": 2
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "18117275426026989",
+     "caption": "👀 ¿Alguna vez te preguntaste para qué sirve el punto amarillo de los neumáticos?\nNo está de adorno: es una referencia importante al momento del montaje y balanceo, ya que indica el punto más liviano de la cubierta.\n¡Los detalles también hacen la diferencia! \n¿Ya conocías este dato? Te leemos en los comentarios. �",
+     "comments_count": 0,
+     "like_count": 21,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dfniu3COM9K/",
+     "timestamp": "2026-11-11T22:22:13+0000",
+     "estadisticas": {
+      "reach": [
+       {
+        "id": "18117275426026989/insights/reach/lifetime",
+        "name": "reach",
+        "period": "lifetime",
+        "title": "Cuentas alcanzadas",
+        "description": "Número de cuentas únicas que vieron este reel al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias reproducciones de los reels por parte de las mismas cuentas. Esta métrica es una estimación.",
+        "values": [
+         {
+          "value": 302
+         }
+        ]
+       }
+      ],
+      "views": [
+       {
+        "id": "18117275426026989/insights/views/lifetime",
+        "name": "views",
+        "period": "lifetime",
+        "title": "Reproducciones",
+        "description": "Número de veces que se reprodujeron o se mostraron tus reels.",
+        "values": [
+         {
+          "value": 452
+         }
+        ]
+       }
+      ],
+      "saved": [
+       {
+        "id": "18117275426026989/insights/saved/lifetime",
+        "name": "saved",
+        "period": "lifetime",
+        "title": "Veces que se guardó",
+        "description": "Número de veces que se guardó tu reel.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "shares": [
+       {
+        "id": "18117275426026989/insights/shares/lifetime",
+        "name": "shares",
+        "period": "lifetime",
+        "title": "Veces compartido",
+        "description": "Número de veces que se compartió tu reel.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "total_interactions": [
+       {
+        "id": "18117275426026989/insights/total_interactions/lifetime",
+        "name": "total_interactions",
+        "period": "lifetime",
+        "title": "Interacciones con reels",
+        "description": "Número de Me gusta y comentarios en tus reels, y las veces que se guardaron y compartieron, menos el número de veces que las personas indicaron que ya no les gustan, los eliminaron de los elementos guardados o borraron comentarios.",
+        "values": [
+         {
+          "value": 22
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "18106911956359906",
+     "caption": "¿Mito o realidad? ¡Es un mito! 🤔\n\nPodés tener los mejores frenos, pero si tus neumáticos no están en condiciones, la seguridad al volante se ve comprometida.\n\nEspecialmente cuando llueve, el dibujo de las cubiertas es clave para evacuar el agua y mantener la adherencia al asfalto.\n\nNo dejes que la lluvia te sorprenda. Revisá tus neumáticos y viajá seguro.\n\n📲 Consultanos al 2954 548241.\n📍 Dynamis Neumáticos | Santa Rosa, La Pampa.\n\nViajá seguro. Viajá con Dynamis.",
+     "comments_count": 0,
+     "like_count": 3,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DfdT9LMDOvp/",
+     "timestamp": "2026-11-07T23:00:16+0000",
+     "estadisticas": {
+      "reach": [
+       {
+        "id": "18106911956359906/insights/reach/lifetime",
+        "name": "reach",
+        "period": "lifetime",
+        "title": "Cuentas alcanzadas",
+        "description": "Número de cuentas únicas que vieron este contenedor de secuencia al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias visualizaciones de tu contenedor de secuencia por parte de las mismas cuentas. Esta métrica es una estimación.",
+        "values": [
+         {
+          "value": 38
+         }
+        ]
+       }
+      ],
+      "views": [
+       {
+        "id": "18106911956359906/insights/views/lifetime",
+        "name": "views",
+        "period": "lifetime",
+        "title": "Visualizaciones",
+        "description": "Número de veces que se vio o se mostró tu publicación.",
+        "values": [
+         {
+          "value": 139
+         }
+        ]
+       }
+      ],
+      "saved": [
+       {
+        "id": "18106911956359906/insights/saved/lifetime",
+        "name": "saved",
+        "period": "lifetime",
+        "title": "Veces que se guardó",
+        "description": "Número de veces que se guardó tu publicación.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "shares": [
+       {
+        "id": "18106911956359906/insights/shares/lifetime",
+        "name": "shares",
+        "period": "lifetime",
+        "title": "Veces compartido",
+        "description": "Número de veces que se compartió tu publicación.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "total_interactions": [
+       {
+        "id": "18106911956359906/insights/total_interactions/lifetime",
+        "name": "total_interactions",
+        "period": "lifetime",
+        "title": "Interacciones con la publicación",
+        "description": "Número de Me gusta y comentarios en tu publicación, y las veces que se guardó o compartió, menos el número de veces que las personas indicaron que ya no les gusta, la eliminaron de los elementos guardados o borraron comentarios.",
+        "values": [
+         {
+          "value": 3
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "18639568108013840",
+     "caption": "Tus neumáticos también necesitan cuidados. 🚗\n\nHay hábitos que parecen pequeños, pero hacen una gran diferencia en la vida útil de tus cubiertas.\n\nEn este carrusel te contamos 4 errores frecuentes que podés evitar para cuidar tus neumáticos, mejorar su rendimiento y viajar más seguro.\n\nGuardá este post para tenerlo presente. \n\n📍 Dynamis Neumáticos | Santa Rosa, La Pampa.\n📲 2954 548241",
+     "comments_count": 0,
+     "like_count": 4,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DfXTbZ3DJoG/",
+     "timestamp": "2026-11-05T15:00:13+0000",
+     "estadisticas": {
+      "reach": [
+       {
+        "id": "18639568108013840/insights/reach/lifetime",
+        "name": "reach",
+        "period": "lifetime",
+        "title": "Cuentas alcanzadas",
+        "description": "Número de cuentas únicas que vieron este contenedor de secuencia al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias visualizaciones de tu contenedor de secuencia por parte de las mismas cuentas. Esta métrica es una estimación.",
+        "values": [
+         {
+          "value": 21
+         }
+        ]
+       }
+      ],
+      "views": [
+       {
+        "id": "18639568108013840/insights/views/lifetime",
+        "name": "views",
+        "period": "lifetime",
+        "title": "Visualizaciones",
+        "description": "Número de veces que se vio o se mostró tu publicación.",
+        "values": [
+         {
+          "value": 73
+         }
+        ]
+       }
+      ],
+      "saved": [
+       {
+        "id": "18639568108013840/insights/saved/lifetime",
+        "name": "saved",
+        "period": "lifetime",
+        "title": "Veces que se guardó",
+        "description": "Número de veces que se guardó tu publicación.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "shares": [
+       {
+        "id": "18639568108013840/insights/shares/lifetime",
+        "name": "shares",
+        "period": "lifetime",
+        "title": "Veces compartido",
+        "description": "Número de veces que se compartió tu publicación.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "total_interactions": [
+       {
+        "id": "18639568108013840/insights/total_interactions/lifetime",
+        "name": "total_interactions",
+        "period": "lifetime",
+        "title": "Interacciones con la publicación",
+        "description": "Número de Me gusta y comentarios en tu publicación, y las veces que se guardó o compartió, menos el número de veces que las personas indicaron que ya no les gusta, la eliminaron de los elementos guardados o borraron comentarios.",
+        "values": [
+         {
+          "value": 4
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "17952124860054060",
+     "caption": "🚙 DUNLOP GRANDTREK AT25\n\nUn neumático pensado para acompañarte en cada camino.\n\nCon un diseño que ofrece buen desempeño en ciudad, ruta y caminos de ripio, el Grandtrek AT25 combina confort, seguridad y durabilidad para que disfrutes cada viaje.\n\n✔️ Mayor confort de marcha.\n✔️ Buen drenaje en superficies mojadas.\n✔️ Desgaste parejo y mayor vida útil.\n\n📲 Consultanos por precio y disponibilidad.\n📞 2954 548241\n\n📍 Dynamis Neumáticos | Santa Rosa, La Pampa.",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DfN7y7_kZ-T/",
+     "timestamp": "2026-11-01T23:40:02+0000",
+     "estadisticas": {
+      "reach": [
+       {
+        "id": "17952124860054060/insights/reach/lifetime",
+        "name": "reach",
+        "period": "lifetime",
+        "title": "Cuentas alcanzadas",
+        "description": "Número de cuentas únicas que vieron este contenedor de secuencia al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias visualizaciones de tu contenedor de secuencia por parte de las mismas cuentas. Esta métrica es una estimación.",
+        "values": [
+         {
+          "value": 22
+         }
+        ]
+       }
+      ],
+      "views": [
+       {
+        "id": "17952124860054060/insights/views/lifetime",
+        "name": "views",
+        "period": "lifetime",
+        "title": "Visualizaciones",
+        "description": "Número de veces que se vio o se mostró tu publicación.",
+        "values": [
+         {
+          "value": 72
+         }
+        ]
+       }
+      ],
+      "saved": [
+       {
+        "id": "17952124860054060/insights/saved/lifetime",
+        "name": "saved",
+        "period": "lifetime",
+        "title": "Veces que se guardó",
+        "description": "Número de veces que se guardó tu publicación.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "shares": [
+       {
+        "id": "17952124860054060/insights/shares/lifetime",
+        "name": "shares",
+        "period": "lifetime",
+        "title": "Veces compartido",
+        "description": "Número de veces que se compartió tu publicación.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "total_interactions": [
+       {
+        "id": "17952124860054060/insights/total_interactions/lifetime",
+        "name": "total_interactions",
+        "period": "lifetime",
+        "title": "Interacciones con la publicación",
+        "description": "Número de Me gusta y comentarios en tu publicación, y las veces que se guardó o compartió, menos el número de veces que las personas indicaron que ya no les gusta, la eliminaron de los elementos guardados o borraron comentarios.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "anuncios": [
+  {
+   "id": "act_2408851726269066",
+   "name": "Dynamis ",
+   "currency": "ARS",
+   "account_status": 1,
+   "anuncios": []
+  }
+ ],
+ "errores": []
+}

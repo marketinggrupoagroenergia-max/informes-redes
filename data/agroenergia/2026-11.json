@@ -1,0 +1,2230 @@
+{
+ "marca": "agroenergia",
+ "mes": "2026-11",
+ "extraido": "2026-12-02T12:53:40+00:00",
+ "version_api": "v23.0",
+ "facebook": [
+  {
+   "id": "360487924048263",
+   "nombre": "Grupo Agroenergía",
+   "perfil": {
+    "name": "Grupo Agroenergía",
+    "fan_count": 10025,
+    "followers_count": 10025,
+    "link": "https://www.facebook.com/360487924048263",
+    "id": "360487924048263"
+   },
+   "estadisticas": {
+    "page_follows": [
+     {
+      "name": "page_follows",
+      "period": "day",
+      "values": [
+       {
+        "value": 10031,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 10031,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 10031,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 10031,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 10031,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 10031,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 10030,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 10030,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 10030,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 10030,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 10028,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 10028,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 10028,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 10028,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 10027,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 10027,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 10027,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 10027,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 10027,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 10027,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 10027,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 10026,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 10026,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 10026,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 10025,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 10026,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 10025,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 10025,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 10025,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 10025,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": "Lifetime Total Follows",
+      "description": "Lifetime: The number of followers of your Facebook Page or profile. This is calculated as the number of follows minus the number of unfollows over the lifetime of your Facebook Page or profile. ",
+      "id": "360487924048263/insights/page_follows/day"
+     }
+    ],
+    "page_daily_follows_unique": [
+     {
+      "name": "page_daily_follows_unique",
+      "period": "day",
+      "values": [
+       {
+        "value": 0,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": "Daily New Follows",
+      "description": "Daily: The number of Meta Accounts that followed your Page in the selected time period. This metric is estimated (Unique Users)",
+      "id": "360487924048263/insights/page_daily_follows_unique/day"
+     }
+    ],
+    "page_daily_unfollows_unique": [
+     {
+      "name": "page_daily_unfollows_unique",
+      "period": "day",
+      "values": [
+       {
+        "value": 0,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": "Daily New Unfollows",
+      "description": "Daily: The number of Meta Accounts that unfollowed your Page in the selected time period. This metric is estimated. (Unique Users)",
+      "id": "360487924048263/insights/page_daily_unfollows_unique/day"
+     }
+    ],
+    "page_media_view": [
+     {
+      "name": "page_media_view",
+      "period": "day",
+      "values": [
+       {
+        "value": 32,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 45,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 23,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 105,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 120,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 45,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 283,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 41,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 30,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 28,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 25,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 47,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 166,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 19,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 151,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 66,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 101,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 35,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 21,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 231,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 73,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 169,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 140,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 21,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 44,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 135,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 23,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 31,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 325,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 70,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": "Visualizaciones de Facebook",
+      "description": "Número de veces que se mostró en la pantalla de una persona contenido de tu página, incluidas publicaciones, historias, anuncios y otros contenidos.",
+      "id": "360487924048263/insights/page_media_view/day"
+     }
+    ],
+    "page_total_media_view_unique": [
+     {
+      "name": "page_total_media_view_unique",
+      "period": "day",
+      "values": [
+       {
+        "value": 22,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 12,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 15,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 79,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 101,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 35,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 257,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 35,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 23,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 12,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 12,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 13,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 82,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 19,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 134,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 51,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 35,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 18,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 14,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 198,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 49,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 147,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 107,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 20,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 16,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 110,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 15,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 18,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 290,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 63,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": null,
+      "description": "Número total de espectadores únicos de contenido multimedia de una página de Facebook",
+      "id": "360487924048263/insights/page_total_media_view_unique/day"
+     }
+    ],
+    "page_post_engagements": [
+     {
+      "name": "page_post_engagements",
+      "period": "day",
+      "values": [
+       {
+        "value": 0,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 6,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 3,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 3,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 3,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": "Daily Post Engagements",
+      "description": "Daily: The number of times people have engaged with your posts through like, comments and shares and more.",
+      "id": "360487924048263/insights/page_post_engagements/day"
+     }
+    ],
+    "page_views_total": [
+     {
+      "name": "page_views_total",
+      "period": "day",
+      "values": [
+       {
+        "value": 3,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 8,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 7,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 13,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 14,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 8,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 7,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 5,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 6,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 4,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 3,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 9,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 19,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 3,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 4,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 6,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 7,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 6,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 13,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 9,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 5,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 6,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 5,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": "Daily Total views count per Page",
+      "description": "Daily: Total views count per Page",
+      "id": "360487924048263/insights/page_views_total/day"
+     }
+    ]
+   },
+   "publicaciones": [
+    {
+     "id": "360487924048263_2047093653237973",
+     "created_time": "2026-11-30T00:16:48+0000",
+     "message": "🏁 ¡Sorteamos merch de El Titán en AXION Energy!\n\nTenemos 2 premios para 2 ganadores:\n\n🥇 Primer premio: una remera + una gorra blanca.\n🥈 Segundo premio: una gorra.\n\n¿Cómo participar?\n1️⃣ Seguí nuestra cuenta.\n2️⃣ Dejanos en comentarios un mensaje de aliento para El Titán. ¡Queremos leer todo ese apoyo!\n\n(SORTEO SOLO EN INSTAGRAM)\n\n📍 Retiro de premios: en nuestro Spot AXION Energy, ubicado en Av. Circunvalación y Schmidt, Santa Rosa.\n\nSi el/la ganador/a necesita recibir el premio en otra localidad, el costo del envío estará a su cargo.\n\n¡Sumate, dejá tu mensaje y participá! 🏁",
+     "permalink_url": "https://www.facebook.com/reel/1190694293623440/",
+     "status_type": "added_video",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "ranked",
+       "total_count": 1,
+       "can_comment": true
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 3,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 395
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "360487924048263_2047093653237973/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 2
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "360487924048263_2047093653237973/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {
+           "like": 2,
+           "love": 1
+          }
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "360487924048263_2047093653237973/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "360487924048263_2043060630307942",
+     "created_time": "2026-11-26T18:11:18+0000",
+     "message": "🚀 Construir futuro también es acercar oportunidades.\n\nDesde Agroenergía participamos de la jornada “Construir futuro en La Pampa: jóvenes, trabajo y producción”, realizada en Catriló, un espacio de encuentro e intercambio que reunió a jóvenes para acercarlos al mundo laboral y productivo.\n\nCompartimos nuestra experiencia, presentamos el trabajo que hacemos y conversamos sobre las oportunidades que ofrece el sector para quienes comienzan a proyectar su futuro profesional.\n\nCreemos que acompañar a las nuevas generaciones es también apostar al desarrollo de nuestra comunidad.",
+     "permalink_url": "https://www.facebook.com/reel/1707556611026431/",
+     "status_type": "added_video",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": true
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 0,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 116
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "360487924048263_2043060630307942/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 0
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "360487924048263_2043060630307942/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {}
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "360487924048263_2043060630307942/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "360487924048263_2038224800791525",
+     "created_time": "2026-11-23T02:00:14+0000",
+     "message": "Llegó el momento de hacer balance 🤝\nEmpezamos a cerrar el año como mejor sabemos hacerlo: en equipo.\nAdministración Central abrió los encuentros de balance con un desayuno para repasar lo vivido y proyectar lo que viene ☕\nLo que construimos juntos es lo que nos impulsa hacia el 2027 💪",
+     "permalink_url": "https://www.facebook.com/reel/4637000673236791/",
+     "status_type": "added_video",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": true
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 0,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 274
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "360487924048263_2038224800791525/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 3
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "360487924048263_2038224800791525/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {}
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "360487924048263_2038224800791525/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "360487924048263_2035291107751561",
+     "created_time": "2026-11-20T17:44:43+0000",
+     "message": "🏁 ¡Atención, fans del Titán!\n\nLa pasión por Agustín Canapino también se lleva puesta. 🔥\n\nYa podés conseguir la Edición Limitada Copa de Oro AXION energy.\n\n👕 Remera: $45.000\n🧢 Gorra: $25.000\n\n🏆 Combo remera + gorra: $60.000\nActivando el cupón de ON en la app.\n\n💳 Y además, con Pampa Promos tenés 4 cuotas sin interés.\n\n¡No te quedes sin tu merchandising del Titán!",
+     "permalink_url": "https://www.facebook.com/reel/1492912599401130/",
+     "status_type": "added_video",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": true
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 3,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 304
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "360487924048263_2035291107751561/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 6
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "360487924048263_2035291107751561/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {
+           "like": 3
+          }
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "360487924048263_2035291107751561/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "360487924048263_2028500748430597",
+     "created_time": "2026-11-15T20:06:47+0000",
+     "message": "⛽ Cargar combustible de manera segura también depende de vos.\n\nHay pequeños hábitos que hacen una gran diferencia. Antes de cargar, tené en cuenta estos tres consejos:\n\n1️⃣ Alineá la tapa del tanque con el surtidor.\n2️⃣ Apagá el motor y las luces antes de comenzar.\n3️⃣ Evitá usar el celular durante la carga.\n\nSon detalles simples que ayudan a prevenir riesgos y hacen que cada parada sea más segura.\n\n📍 Te esperamos en Av. Circunvalación y Alberdi, Santa Rosa, La Pampa.",
+     "permalink_url": "https://www.facebook.com/reel/3590339134486795/",
+     "status_type": "added_video",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": true
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 0,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 238
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "360487924048263_2028500748430597/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 2
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "360487924048263_2028500748430597/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {}
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "360487924048263_2028500748430597/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "360487924048263_2025802658700406",
+     "created_time": "2026-11-13T19:05:12+0000",
+     "message": "🔥 ¡LOS SÁBADOS SUPER FELICES SE RENUEVAN! 🔥\n\n⛽ $100 de descuento por litro en Nafta Premium y Euro\n💚 Acumulable con el 25 % de descuento del Banco Pampa.\n\nTodos los sábados, en todas nuestras estaciones:\n📍 Puma Energy: Av. Circunvalación y Alberdi, Santa Rosa\n📍 Axion Energy: Av. Circunvalación y Schmidt, Santa Rosa\n📍 Shell Catriló: Ruta Nacional N° 5, km 526\n📍 Trenel Agroenergía\n📍 Caleufú Agroenergía\n📍 Barón Agroenergía\n\n👉 Este sábado vení a cargar con la nueva promo. ¡Te esperamos!",
+     "permalink_url": "https://www.facebook.com/reel/1149147467479436/",
+     "status_type": "added_video",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": true
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 0,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 103
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "360487924048263_2025802658700406/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 0
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "360487924048263_2025802658700406/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {}
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "360487924048263_2025802658700406/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "360487924048263_2018260776121261",
+     "created_time": "2026-11-07T19:54:25+0000",
+     "message": "Una parada, varias soluciones. ⛽\n\nEn Axion Energy no solo cargás combustible: también podés limpiar los vidrios, completar los fluidos de tu vehículo y aprovechar nuestros espacios para hacer una pausa.\n\nTodo en un mismo lugar, sin vueltas y sin perder tiempo.\n\n📍 Av. Circunvalación esquina Schmidt, Santa Rosa, La Pampa.\n\n¡Te esperamos en Axion Energy!",
+     "permalink_url": "https://www.facebook.com/reel/1142808064783646/",
+     "status_type": "added_video",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": true
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 0,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 335
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "360487924048263_2018260776121261/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 1
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "360487924048263_2018260776121261/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {}
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "360487924048263_2018260776121261/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "360487924048263_2014921556455183",
+     "created_time": "2026-11-05T03:00:23+0000",
+     "message": "🚛 ¿Necesitás renovar el aceite de tu maquinaria o vehículo diésel?\n\nEn Grupo Agroenergía tenemos estas súper promos Puma Lubricants en envases de 20 litros:\n\n🔴 Hydraulic AW ISO 68: $142.000\n🔴 Puma HD Super S 15W-40: $156.000\n\nAcercate a nuestra estación Puma Energy y aprovechá estas oportunidades para mantener tu maquinaria siempre a punto. 💪\n\n📍 ¡Te esperamos!",
+     "permalink_url": "https://www.facebook.com/reel/2538721853290997/",
+     "status_type": "added_video",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": true
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 0,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 223
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "360487924048263_2014921556455183/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 1
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "360487924048263_2014921556455183/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {}
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "360487924048263_2014921556455183/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "instagram": [
+  {
+   "id": "17841402071197975",
+   "perfil": {
+    "username": "grupo.agroenergia",
+    "followers_count": 10911,
+    "follows_count": 4692,
+    "media_count": 1987,
+    "id": "28934785046187755"
+   },
+   "estadisticas": {
+    "reach": [
+     {
+      "name": "reach",
+      "period": "day",
+      "title": "Accounts reached",
+      "description": "The number of unique accounts that have seen your content, at least once, including in ads. Content includes posts, stories, reels, videos and live videos. Reach is different from impressions, which may include multiple views of your content by the same accounts. This metric is estimated and in development.",
+      "total_value": {
+       "value": 7824
+      },
+      "id": "17841402071197975/insights/reach/day",
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "views": [
+     {
+      "name": "views",
+      "period": "day",
+      "title": "Views",
+      "description": "The number of times your content was played or displayed. Content includes reels, posts, stories.",
+      "total_value": {
+       "value": 49189
+      },
+      "id": "17841402071197975/insights/views/day",
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "total_interactions": [
+     {
+      "name": "total_interactions",
+      "period": "day",
+      "title": "Content interactions",
+      "description": "The total number of post interactions, story interactions, reels interactions, video interactions and live video interactions, including any interactions on boosted content.",
+      "total_value": {
+       "value": 744
+      },
+      "id": "17841402071197975/insights/total_interactions/day",
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "accounts_engaged": [
+     {
+      "name": "accounts_engaged",
+      "period": "day",
+      "title": "Accounts engaged",
+      "description": "The number of accounts that have interacted with your content, including in ads. Content includes posts, stories, reels, videos and live videos. Interactions can include actions such as likes, saves, comments, shares or replies. These metrics are estimated and in development.",
+      "total_value": {
+       "value": 415
+      },
+      "id": "17841402071197975/insights/accounts_engaged/day",
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "likes": [
+     {
+      "name": "likes",
+      "period": "day",
+      "title": "Likes",
+      "description": "The number of likes on your posts, reels and videos.",
+      "total_value": {
+       "value": 523
+      },
+      "id": "17841402071197975/insights/likes/day",
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "comments": [
+     {
+      "name": "comments",
+      "period": "day",
+      "title": "Comments",
+      "description": "The number of comments on your posts, reels, videos, and live videos.",
+      "total_value": {
+       "value": 14
+      },
+      "id": "17841402071197975/insights/comments/day",
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "shares": [
+     {
+      "name": "shares",
+      "period": "day",
+      "title": "Shares",
+      "description": "The number of shares of your posts, stories, reels, videos and live videos.",
+      "total_value": {
+       "value": 91
+      },
+      "id": "17841402071197975/insights/shares/day",
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "saves": [
+     {
+      "name": "saves",
+      "period": "day",
+      "title": "Saves",
+      "description": "The number of saves of your posts, reels and videos.",
+      "total_value": {
+       "value": 16
+      },
+      "id": "17841402071197975/insights/saves/day",
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "profile_links_taps": [
+     {
+      "name": "profile_links_taps",
+      "period": "day",
+      "title": "Profile links taps",
+      "description": "The number of taps on your business address, call button, email button and text button.",
+      "total_value": {
+       "value": 10
+      },
+      "id": "17841402071197975/insights/profile_links_taps/day",
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "follows_and_unfollows": [
+     {
+      "name": "follows_and_unfollows",
+      "period": "day",
+      "title": "Follows and unfollows",
+      "description": "The number of accounts that followed you and the number of accounts that unfollowed you or left Instagram in the selected time period.",
+      "total_value": {
+       "breakdowns": [
+        {
+         "dimension_keys": [
+          "follow_type"
+         ],
+         "results": [
+          {
+           "dimension_values": [
+            "FOLLOWER"
+           ],
+           "value": 85
+          },
+          {
+           "dimension_values": [
+            "NON_FOLLOWER"
+           ],
+           "value": 78
+          }
+         ]
+        }
+       ]
+      },
+      "id": "17841402071197975/insights/follows_and_unfollows/day",
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ]
+   },
+   "publicaciones": [
+    {
+     "id": "18124086628974057",
+     "caption": "🏁 ¡Sorteamos merch de El Titán en AXION Energy!\n\nTenemos 2 premios para 2 ganadores:\n\n🥇 Primer premio: una remera + una gorra blanca.\n🥈 Segundo premio: una gorra.\n\n¿Cómo participar?\n1️⃣ Seguí nuestra cuenta.\n2️⃣ Dejanos en comentarios un mensaje de aliento para El Titán. ¡Queremos leer todo ese apoyo!\n\n📍 Retiro de premios: en nuestro Spot AXION Energy, ubicado en Av. Circunvalación y Schmidt, Santa Rosa.\n\nSi el/la ganador/a necesita recibir el premio en otra localidad, el costo del envío estará a su cargo.\n\n¡Sumate, dejá tu mensaje y participá! 🏁",
+     "media_type": "VIDEO",
+     "media_product_type": "REELS",
+     "timestamp": "2026-11-29T22:25:05+0000",
+     "permalink": "https://www.instagram.com/reel/DgV5cRJMDNL/",
+     "like_count": 8,
+     "comments_count": 10,
+     "estadisticas": {
+      "reach": [
+       {
+        "name": "reach",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 1049
+         }
+        ],
+        "title": "Accounts reached",
+        "description": "The number of unique accounts that have seen this reel, at least once. Reach is different from impressions, which may include multiple views of your reel by the same accounts. This metric is estimated.",
+        "id": "18124086628974057/insights/reach/lifetime"
+       }
+      ],
+      "views": [
+       {
+        "name": "views",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 1803
+         }
+        ],
+        "title": "Views",
+        "description": "The number of times your reels was played or displayed.",
+        "id": "18124086628974057/insights/views/lifetime"
+       }
+      ],
+      "saved": [
+       {
+        "name": "saved",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 2
+         }
+        ],
+        "title": "Saved",
+        "description": "The number of saves of your reel.",
+        "id": "18124086628974057/insights/saved/lifetime"
+       }
+      ],
+      "shares": [
+       {
+        "name": "shares",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 5
+         }
+        ],
+        "title": "Shares",
+        "description": "The number of shares of your reel.",
+        "id": "18124086628974057/insights/shares/lifetime"
+       }
+      ],
+      "total_interactions": [
+       {
+        "name": "total_interactions",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 25
+         }
+        ],
+        "title": "Reels interactions",
+        "description": "The number of likes, saves, comments and shares on your reels minus the number of unlikes, unsaves and deleted comments.",
+        "id": "18124086628974057/insights/total_interactions/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "17984114109137299",
+     "caption": "🚀 Construir futuro también es acercar oportunidades.\n\nDesde Agroenergía participamos de la jornada “Construir futuro en La Pampa: jóvenes, trabajo y producción”, realizada en Catriló, un espacio de encuentro e intercambio que reunió a jóvenes para acercarlos al mundo laboral y productivo.\n\nCompartimos nuestra experiencia, presentamos el trabajo que hacemos y conversamos sobre las oportunidades que ofrece el sector para quienes comienzan a proyectar su futuro profesional.\n\nCreemos que acompañar a las nuevas generaciones es también apostar al desarrollo de nuestra comunidad.",
+     "media_type": "VIDEO",
+     "media_product_type": "REELS",
+     "timestamp": "2026-11-25T21:30:04+0000",
+     "permalink": "https://www.instagram.com/reel/DgLf-cYMDmS/",
+     "like_count": 3,
+     "comments_count": 0,
+     "estadisticas": {
+      "reach": [
+       {
+        "name": "reach",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 277
+         }
+        ],
+        "title": "Accounts reached",
+        "description": "The number of unique accounts that have seen this reel, at least once. Reach is different from impressions, which may include multiple views of your reel by the same accounts. This metric is estimated.",
+        "id": "17984114109137299/insights/reach/lifetime"
+       }
+      ],
+      "views": [
+       {
+        "name": "views",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 499
+         }
+        ],
+        "title": "Views",
+        "description": "The number of times your reels was played or displayed.",
+        "id": "17984114109137299/insights/views/lifetime"
+       }
+      ],
+      "saved": [
+       {
+        "name": "saved",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 1
+         }
+        ],
+        "title": "Saved",
+        "description": "The number of saves of your reel.",
+        "id": "17984114109137299/insights/saved/lifetime"
+       }
+      ],
+      "shares": [
+       {
+        "name": "shares",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 0
+         }
+        ],
+        "title": "Shares",
+        "description": "The number of shares of your reel.",
+        "id": "17984114109137299/insights/shares/lifetime"
+       }
+      ],
+      "total_interactions": [
+       {
+        "name": "total_interactions",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 4
+         }
+        ],
+        "title": "Reels interactions",
+        "description": "The number of likes, saves, comments and shares on your reels minus the number of unlikes, unsaves and deleted comments.",
+        "id": "17984114109137299/insights/total_interactions/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "18121789154049147",
+     "caption": "🏁 ¡Atención, fans del Titán!\n\nLa pasión por Agustín Canapino también se lleva puesta. 🔥\n\nYa podés conseguir la Edición Limitada Copa de Oro AXION energy.\n\n👕 Remera: $45.000\n🧢 Gorra: $25.000\n\n🏆 Combo remera + gorra: $60.000\nActivando el cupón de ON en la app.\n\n💳 Y además, con Pampa Promos tenés 4 cuotas sin interés.\n\n¡No te quedes sin tu merchandising del Titán!",
+     "media_type": "VIDEO",
+     "media_product_type": "REELS",
+     "timestamp": "2026-11-20T21:05:02+0000",
+     "permalink": "https://www.instagram.com/reel/Df-lL2mM8i5/",
+     "like_count": 18,
+     "comments_count": 0,
+     "estadisticas": {
+      "reach": [
+       {
+        "name": "reach",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 1051
+         }
+        ],
+        "title": "Accounts reached",
+        "description": "The number of unique accounts that have seen this reel, at least once. Reach is different from impressions, which may include multiple views of your reel by the same accounts. This metric is estimated.",
+        "id": "18121789154049147/insights/reach/lifetime"
+       }
+      ],
+      "views": [
+       {
+        "name": "views",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 2005
+         }
+        ],
+        "title": "Views",
+        "description": "The number of times your reels was played or displayed.",
+        "id": "18121789154049147/insights/views/lifetime"
+       }
+      ],
+      "saved": [
+       {
+        "name": "saved",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 0
+         }
+        ],
+        "title": "Saved",
+        "description": "The number of saves of your reel.",
+        "id": "18121789154049147/insights/saved/lifetime"
+       }
+      ],
+      "shares": [
+       {
+        "name": "shares",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 4
+         }
+        ],
+        "title": "Shares",
+        "description": "The number of shares of your reel.",
+        "id": "18121789154049147/insights/shares/lifetime"
+       }
+      ],
+      "total_interactions": [
+       {
+        "name": "total_interactions",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 22
+         }
+        ],
+        "title": "Reels interactions",
+        "description": "The number of likes, saves, comments and shares on your reels minus the number of unlikes, unsaves and deleted comments.",
+        "id": "18121789154049147/insights/total_interactions/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "17907284769603215",
+     "caption": "Llegó el momento de hacer balance 🤝\nEmpezamos a cerrar el año como mejor sabemos hacerlo: en equipo.\nAdministración Central abrió los encuentros de balance con un desayuno para repasar lo vivido y proyectar lo que viene ☕\nLo que construimos juntos es lo que nos impulsa hacia el 2027 💪",
+     "media_type": "VIDEO",
+     "media_product_type": "REELS",
+     "timestamp": "2026-11-18T21:40:01+0000",
+     "permalink": "https://www.instagram.com/reel/Df5d_7ROg58/",
+     "like_count": 31,
+     "comments_count": 0,
+     "estadisticas": {
+      "reach": [
+       {
+        "name": "reach",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 1623
+         }
+        ],
+        "title": "Accounts reached",
+        "description": "The number of unique accounts that have seen this reel, at least once. Reach is different from impressions, which may include multiple views of your reel by the same accounts. This metric is estimated.",
+        "id": "17907284769603215/insights/reach/lifetime"
+       }
+      ],
+      "views": [
+       {
+        "name": "views",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 2893
+         }
+        ],
+        "title": "Views",
+        "description": "The number of times your reels was played or displayed.",
+        "id": "17907284769603215/insights/views/lifetime"
+       }
+      ],
+      "saved": [
+       {
+        "name": "saved",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 0
+         }
+        ],
+        "title": "Saved",
+        "description": "The number of saves of your reel.",
+        "id": "17907284769603215/insights/saved/lifetime"
+       }
+      ],
+      "shares": [
+       {
+        "name": "shares",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 7
+         }
+        ],
+        "title": "Shares",
+        "description": "The number of shares of your reel.",
+        "id": "17907284769603215/insights/shares/lifetime"
+       }
+      ],
+      "total_interactions": [
+       {
+        "name": "total_interactions",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 38
+         }
+        ],
+        "title": "Reels interactions",
+        "description": "The number of likes, saves, comments and shares on your reels minus the number of unlikes, unsaves and deleted comments.",
+        "id": "17907284769603215/insights/total_interactions/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "18188496952420694",
+     "caption": "⛽ Cargar combustible de manera segura también depende de vos.\n\nHay pequeños hábitos que hacen una gran diferencia. Antes de cargar, tené en cuenta estos tres consejos:\n\n1️⃣ Alineá la tapa del tanque con el surtidor.\n2️⃣ Apagá el motor y las luces antes de comenzar.\n3️⃣ Evitá usar el celular durante la carga.\n\nSon detalles simples que ayudan a prevenir riesgos y hacen que cada parada sea más segura.\n\n📍 Te esperamos en Av. Circunvalación y Alberdi, Santa Rosa, La Pampa.",
+     "media_type": "VIDEO",
+     "media_product_type": "REELS",
+     "timestamp": "2026-11-15T21:32:14+0000",
+     "permalink": "https://www.instagram.com/reel/DfxwH1TtajL/",
+     "like_count": 91,
+     "comments_count": 0,
+     "estadisticas": {
+      "reach": [
+       {
+        "name": "reach",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 2831
+         }
+        ],
+        "title": "Accounts reached",
+        "description": "The number of unique accounts that have seen this reel, at least once. Reach is different from impressions, which may include multiple views of your reel by the same accounts. This metric is estimated.",
+        "id": "18188496952420694/insights/reach/lifetime"
+       }
+      ],
+      "views": [
+       {
+        "name": "views",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 3339
+         }
+        ],
+        "title": "Views",
+        "description": "The number of times your reels was played or displayed.",
+        "id": "18188496952420694/insights/views/lifetime"
+       }
+      ],
+      "saved": [
+       {
+        "name": "saved",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 1
+         }
+        ],
+        "title": "Saved",
+        "description": "The number of saves of your reel.",
+        "id": "18188496952420694/insights/saved/lifetime"
+       }
+      ],
+      "shares": [
+       {
+        "name": "shares",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 2
+         }
+        ],
+        "title": "Shares",
+        "description": "The number of shares of your reel.",
+        "id": "18188496952420694/insights/shares/lifetime"
+       }
+      ],
+      "total_interactions": [
+       {
+        "name": "total_interactions",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 94
+         }
+        ],
+        "title": "Reels interactions",
+        "description": "The number of likes, saves, comments and shares on your reels minus the number of unlikes, unsaves and deleted comments.",
+        "id": "18188496952420694/insights/total_interactions/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "18107030402002247",
+     "caption": "Una parada, varias soluciones. ⛽\n\nEn Axion Energy no solo cargás combustible: también podés limpiar los vidrios, completar los fluidos de tu vehículo y aprovechar nuestros espacios para hacer una pausa.\n\nTodo en un mismo lugar, sin vueltas y sin perder tiempo.\n\n📍 Av. Circunvalación esquina Schmidt, Santa Rosa, La Pampa.\n\n¡Te esperamos en Axion Energy!",
+     "media_type": "VIDEO",
+     "media_product_type": "REELS",
+     "timestamp": "2026-11-08T00:20:04+0000",
+     "permalink": "https://www.instagram.com/reel/DfddIPksHIn/",
+     "like_count": 25,
+     "comments_count": 2,
+     "estadisticas": {
+      "reach": [
+       {
+        "name": "reach",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 934
+         }
+        ],
+        "title": "Accounts reached",
+        "description": "The number of unique accounts that have seen this reel, at least once. Reach is different from impressions, which may include multiple views of your reel by the same accounts. This metric is estimated.",
+        "id": "18107030402002247/insights/reach/lifetime"
+       }
+      ],
+      "views": [
+       {
+        "name": "views",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 1672
+         }
+        ],
+        "title": "Views",
+        "description": "The number of times your reels was played or displayed.",
+        "id": "18107030402002247/insights/views/lifetime"
+       }
+      ],
+      "saved": [
+       {
+        "name": "saved",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 3
+         }
+        ],
+        "title": "Saved",
+        "description": "The number of saves of your reel.",
+        "id": "18107030402002247/insights/saved/lifetime"
+       }
+      ],
+      "shares": [
+       {
+        "name": "shares",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 7
+         }
+        ],
+        "title": "Shares",
+        "description": "The number of shares of your reel.",
+        "id": "18107030402002247/insights/shares/lifetime"
+       }
+      ],
+      "total_interactions": [
+       {
+        "name": "total_interactions",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 40
+         }
+        ],
+        "title": "Reels interactions",
+        "description": "The number of likes, saves, comments and shares on your reels minus the number of unlikes, unsaves and deleted comments.",
+        "id": "18107030402002247/insights/total_interactions/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "18381209863241984",
+     "caption": "🚛 ¿Necesitás renovar el aceite de tu maquinaria o vehículo diésel?\n\nEn Grupo Agroenergía tenemos estas súper promos Puma Lubricants en envases de 20 litros:\n\n🔴 Hydraulic AW ISO 68: $142.000\n🔴 Puma HD Super S 15W-40: $156.000\n\nAcercate a nuestra estación Puma Energy y aprovechá estas oportunidades para mantener tu maquinaria siempre a punto. 💪\n\n📍 ¡Te esperamos!",
+     "media_type": "VIDEO",
+     "media_product_type": "REELS",
+     "timestamp": "2026-11-04T23:05:03+0000",
+     "permalink": "https://www.instagram.com/reel/DfVmJVdMxll/",
+     "like_count": 8,
+     "comments_count": 0,
+     "estadisticas": {
+      "reach": [
+       {
+        "name": "reach",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 556
+         }
+        ],
+        "title": "Accounts reached",
+        "description": "The number of unique accounts that have seen this reel, at least once. Reach is different from impressions, which may include multiple views of your reel by the same accounts. This metric is estimated.",
+        "id": "18381209863241984/insights/reach/lifetime"
+       }
+      ],
+      "views": [
+       {
+        "name": "views",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 889
+         }
+        ],
+        "title": "Views",
+        "description": "The number of times your reels was played or displayed.",
+        "id": "18381209863241984/insights/views/lifetime"
+       }
+      ],
+      "saved": [
+       {
+        "name": "saved",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 0
+         }
+        ],
+        "title": "Saved",
+        "description": "The number of saves of your reel.",
+        "id": "18381209863241984/insights/saved/lifetime"
+       }
+      ],
+      "shares": [
+       {
+        "name": "shares",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 1
+         }
+        ],
+        "title": "Shares",
+        "description": "The number of shares of your reel.",
+        "id": "18381209863241984/insights/shares/lifetime"
+       }
+      ],
+      "total_interactions": [
+       {
+        "name": "total_interactions",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 9
+         }
+        ],
+        "title": "Reels interactions",
+        "description": "The number of likes, saves, comments and shares on your reels minus the number of unlikes, unsaves and deleted comments.",
+        "id": "18381209863241984/insights/total_interactions/lifetime"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "anuncios": [
+  {
+   "id": "act_1669087713214682",
+   "name": "Agroenergia - Estaciones",
+   "currency": "ARS",
+   "account_status": 1,
+   "anuncios": []
+  },
+  {
+   "id": "act_521683199011492",
+   "name": "Havanna La Pampa",
+   "currency": "ARS",
+   "account_status": 1,
+   "anuncios": []
+  }
+ ],
+ "errores": []
+}

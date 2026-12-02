@@ -1,0 +1,2642 @@
+{
+ "marca": "havanna",
+ "mes": "2026-11",
+ "extraido": "2026-12-02T12:51:58+00:00",
+ "version_api": "v23.0",
+ "facebook": [
+  {
+   "id": "104477896081970",
+   "nombre": "Havanna La Pampa",
+   "perfil": {
+    "name": "Havanna La Pampa",
+    "fan_count": 497,
+    "followers_count": 497,
+    "link": "https://www.facebook.com/104477896081970",
+    "id": "104477896081970"
+   },
+   "estadisticas": {
+    "page_follows": [
+     {
+      "name": "page_follows",
+      "period": "day",
+      "values": [
+       {
+        "value": 498,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 498,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 498,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 498,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 498,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 498,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 498,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 498,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 498,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 498,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 498,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 498,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 498,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 498,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 498,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 498,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 498,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 497,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 497,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 497,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 497,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 497,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 497,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 497,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 497,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 497,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 497,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 497,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 497,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 497,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": "Lifetime Total Follows",
+      "description": "Lifetime: The number of followers of your Facebook Page or profile. This is calculated as the number of follows minus the number of unfollows over the lifetime of your Facebook Page or profile. ",
+      "id": "104477896081970/insights/page_follows/day"
+     }
+    ],
+    "page_daily_follows_unique": [
+     {
+      "name": "page_daily_follows_unique",
+      "period": "day",
+      "values": [
+       {
+        "value": 0,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": "Daily New Follows",
+      "description": "Daily: The number of Meta Accounts that followed your Page in the selected time period. This metric is estimated (Unique Users)",
+      "id": "104477896081970/insights/page_daily_follows_unique/day"
+     }
+    ],
+    "page_daily_unfollows_unique": [
+     {
+      "name": "page_daily_unfollows_unique",
+      "period": "day",
+      "values": [
+       {
+        "value": 0,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": "Daily New Unfollows",
+      "description": "Daily: The number of Meta Accounts that unfollowed your Page in the selected time period. This metric is estimated. (Unique Users)",
+      "id": "104477896081970/insights/page_daily_unfollows_unique/day"
+     }
+    ],
+    "page_media_view": [
+     {
+      "name": "page_media_view",
+      "period": "day",
+      "values": [
+       {
+        "value": 22,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 668,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 109,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 37,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 243,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 4,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 6,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 133,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 3,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 86,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 22,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 16,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 4,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 11,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 261,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 114,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 34,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 8,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 7,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": "Visualizaciones de Facebook",
+      "description": "Número de veces que se mostró en la pantalla de una persona contenido de tu página, incluidas publicaciones, historias, anuncios y otros contenidos.",
+      "id": "104477896081970/insights/page_media_view/day"
+     }
+    ],
+    "page_total_media_view_unique": [
+     {
+      "name": "page_total_media_view_unique",
+      "period": "day",
+      "values": [
+       {
+        "value": 19,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 355,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 71,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 28,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 205,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 4,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 4,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 124,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 3,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 74,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 20,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 8,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 3,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 9,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 201,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 46,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 20,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 7,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 6,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": null,
+      "description": "Número total de espectadores únicos de contenido multimedia de una página de Facebook",
+      "id": "104477896081970/insights/page_total_media_view_unique/day"
+     }
+    ],
+    "page_post_engagements": [
+     {
+      "name": "page_post_engagements",
+      "period": "day",
+      "values": [
+       {
+        "value": 0,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 14,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 4,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 16,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 9,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": "Daily Post Engagements",
+      "description": "Daily: The number of times people have engaged with your posts through like, comments and shares and more.",
+      "id": "104477896081970/insights/page_post_engagements/day"
+     }
+    ],
+    "page_views_total": [
+     {
+      "name": "page_views_total",
+      "period": "day",
+      "values": [
+       {
+        "value": 2,
+        "end_time": "2026-11-02T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-03T08:00:00+0000"
+       },
+       {
+        "value": 7,
+        "end_time": "2026-11-04T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-05T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-06T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-07T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-08T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-09T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-10T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-11T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-12T08:00:00+0000"
+       },
+       {
+        "value": 2,
+        "end_time": "2026-11-13T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-14T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-15T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-16T08:00:00+0000"
+       },
+       {
+        "value": 3,
+        "end_time": "2026-11-17T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-18T08:00:00+0000"
+       },
+       {
+        "value": 4,
+        "end_time": "2026-11-19T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-20T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-21T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-22T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-23T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-24T08:00:00+0000"
+       },
+       {
+        "value": 7,
+        "end_time": "2026-11-25T08:00:00+0000"
+       },
+       {
+        "value": 4,
+        "end_time": "2026-11-26T08:00:00+0000"
+       },
+       {
+        "value": 5,
+        "end_time": "2026-11-27T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-11-28T08:00:00+0000"
+       },
+       {
+        "value": 15,
+        "end_time": "2026-11-29T08:00:00+0000"
+       },
+       {
+        "value": 1,
+        "end_time": "2026-11-30T08:00:00+0000"
+       },
+       {
+        "value": 0,
+        "end_time": "2026-12-01T08:00:00+0000"
+       }
+      ],
+      "title": "Daily Total views count per Page",
+      "description": "Daily: Total views count per Page",
+      "id": "104477896081970/insights/page_views_total/day"
+     }
+    ]
+   },
+   "publicaciones": [
+    {
+     "id": "104477896081970_1431545356713077",
+     "created_time": "2026-11-27T14:48:53+0000",
+     "message": "Muchos ya estaban preguntando 👀 ¡La estabas esperando y ya llegó a nuestro local!\n\nUna caja llena de esos sabores que hacen que las fiestas sean todavía más especiales. Para regalar, llevar a la mesa navideña o regalártela… ¿por qué no? 😉\n\n¿Qué trae? 🎁\n\nLa Caja Navideña Havanna viene con una selección de cosas ricas para disfrutar y compartir:\n\n🍞 Pan dulce con 40% de dulce de leche y chips de chocolate (600 g).\n🍫 Crocante andino con chocolate (100 g).\n🌰 Almendras con chocolate (100 g).\n💚 Pistachos con chocolate (100 g).\n🤎 6 alfajores mixtos.\n🍋 Una caja de galletitas de limón.\n🍫 Una caja de Havannets de tres chocolates.\n\nTodo lo que te gusta de Havanna, reunido en una sola caja. ¿Se te ocurre una mejor manera de empezar a disfrutar la Navidad? 🎄\n\n¡Ya está disponible en nuestro local! ¿Te vas a quedar sin la tuya?",
+     "permalink_url": "https://www.facebook.com/1329778983556382/posts/1431545356713077",
+     "status_type": "added_photos",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "ranked",
+       "total_count": 2,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 1,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 86
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "104477896081970_1431545356713077/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 9
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "104477896081970_1431545356713077/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {
+           "love": 1
+          }
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "104477896081970_1431545356713077/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "104477896081970_1430263970174549",
+     "created_time": "2026-11-26T22:05:20+0000",
+     "message": "🎬 Si nuestro café fuera una novela, tendría charlas interminables, encuentros inesperados, algún que otro chisme y muchas pausas para disfrutar algo rico. ☕ \n\nCada visita tiene su propia historia.🫶\n\n¿Qué título le pondrías a esta novela?",
+     "permalink_url": "https://www.facebook.com/reel/1878618016594807/",
+     "status_type": "added_video",
+     "shares": {
+      "count": 1
+     },
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "ranked",
+       "total_count": 1,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 2,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 274
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "104477896081970_1430263970174549/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 3
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "104477896081970_1430263970174549/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {
+           "like": 1,
+           "haha": 1
+          }
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "104477896081970_1430263970174549/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "104477896081970_1422735490927397",
+     "created_time": "2026-11-22T21:45:16+0000",
+     "message": "Seguí el ritmo y dejate llevar por tu antojo. Un budín Havanna siempre es una buena idea. 🤎\n\n¿Cuál es tu antojo Havanna de hoy?",
+     "permalink_url": "https://www.facebook.com/1329778983556382/posts/1422735490927397",
+     "status_type": "added_photos",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 0,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 19
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "104477896081970_1422735490927397/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 0
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "104477896081970_1422735490927397/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {}
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "104477896081970_1422735490927397/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "104477896081970_1410484082152538",
+     "created_time": "2026-11-16T02:00:31+0000",
+     "message": "Hay cosas que son demasiado ricas como para explicarlas… y Havanna es una de ellas. 🤎\n\nCuando algo es tan rico, no importa el día, la hora ni la ocasión: siempre viene bien un gustito Havanna. ☕🍫\n\nLo bueno se disfruta, lo rico se comparte y Havanna se repite. 😉",
+     "permalink_url": "https://www.facebook.com/reel/1824776185427809/",
+     "status_type": "added_video",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "ranked",
+       "total_count": 1,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 2,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 123
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "104477896081970_1410484082152538/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 3
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "104477896081970_1410484082152538/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {
+           "like": 1,
+           "love": 1
+          }
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "104477896081970_1410484082152538/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "104477896081970_1404262549441358",
+     "created_time": "2026-11-12T17:21:37+0000",
+     "message": "Todavía no hacemos magia… ✨ Pero sí sabemos cómo sacarte una sonrisa: con cosas ricas, un buen cafecito y esos sabores que siempre dan ganas de repetir. 🤎\n\n¿Ya sabés qué vas a elegir hoy?\n\nTe esperamos en Havanna. ☕",
+     "permalink_url": "https://www.facebook.com/reel/1616909470190400/",
+     "status_type": "added_video",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 0,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 139
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "104477896081970_1404262549441358/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 0
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "104477896081970_1404262549441358/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {}
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "104477896081970_1404262549441358/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "104477896081970_1392795633921383",
+     "created_time": "2026-11-06T19:37:13+0000",
+     "message": "No sabemos qué tiene una caja Havanna, pero automáticamente te hace quedar mejor. 🤎\n\nUn poquito más lindo, un poquito más generoso y, definitivamente, alguien a quien todos quieren recibir. \n\n¿Ya tenés la tuya? 😉",
+     "permalink_url": "https://www.facebook.com/reel/1148094011130118/",
+     "status_type": "added_video",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 0,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 250
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "104477896081970_1392795633921383/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 0
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "104477896081970_1392795633921383/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {}
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "104477896081970_1392795633921383/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "104477896081970_1388838654317081",
+     "created_time": "2026-11-05T02:00:26+0000",
+     "message": "Las mejores tardes son esas que se pasan sin apuro, con una buena charla, algo rico en la mesa y la compañía de quienes queremos. 🤎\n\nEn Havanna siempre hay un motivo para juntarse y disfrutar de esos pequeños momentos que hacen bien.\n\n¡Te esperamos para compartir una linda tarde! ☕",
+     "permalink_url": "https://www.facebook.com/reel/1131359566076685/",
+     "status_type": "added_video",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 1,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 89
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "104477896081970_1388838654317081/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 0
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "104477896081970_1388838654317081/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {
+           "like": 1
+          }
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "104477896081970_1388838654317081/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "104477896081970_1385656961301917",
+     "created_time": "2026-11-03T17:54:16+0000",
+     "message": "La primavera pide meriendas que se alargan un poquito más. 🌸☕️\n\nUn café, algo rico y ese plan simple que siempre se disfruta más cuando es compartido.\n\nMándale este Reel a ese amigo con el que vendrías a merendar a Havanna. 🤎",
+     "permalink_url": "https://www.facebook.com/reel/1656313705889733/",
+     "status_type": "added_video",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 1,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 98
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "104477896081970_1385656961301917/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 0
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "104477896081970_1385656961301917/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {
+           "like": 1
+          }
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "104477896081970_1385656961301917/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "104477896081970_1385656657968614",
+     "created_time": "2026-11-03T17:53:58+0000",
+     "message": "Hay días que piden un desayuno así. ☕️🍳🥑\n\nHuevos revueltos + café.\nAvocado toast + café.\n\nDos opciones para arrancar el día con algo rico y bien Havanna.\n\n🔥 Precio promo: $13.500 cada opción.\n\nAhora sí: ¿huevos o avocado? 👀",
+     "permalink_url": "https://www.facebook.com/1329778983556382/posts/1385656657968614",
+     "status_type": "added_photos",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 0,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 42
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "104477896081970_1385656657968614/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 1
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "104477896081970_1385656657968614/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {}
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "104477896081970_1385656657968614/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "104477896081970_1385656514635295",
+     "created_time": "2026-11-03T17:53:57+0000",
+     "message": "🤎 Hoy cumplimos 3 años.\n\nTres años de cafés compartidos, meriendas con amigos, charlas largas y alfajores que viajaron a todos lados. ☕🥐\n\nGracias por elegirnos y por hacernos parte de sus momentos. Este aniversario también es de ustedes, vamos por muchos más. ✨",
+     "permalink_url": "https://www.facebook.com/reel/2201051310760375/",
+     "status_type": "added_video",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "ranked",
+       "total_count": 1,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 2,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 78
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "104477896081970_1385656514635295/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 2
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "104477896081970_1385656514635295/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {
+           "like": 2
+          }
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "104477896081970_1385656514635295/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "104477896081970_1385650677969212",
+     "created_time": "2026-11-03T17:53:23+0000",
+     "message": "Hay cosas que se disfrutan más con un café de por medio. ☕🤎\n \nUna charla, un consejo, una duda o esas ganas de compartir a un buen momento. En Havanna, siempre hay lugar para una pausa rica y una buena conversación.\n\n¿Con quién te sentarías a compartir este momento? 👀 te leemos en los comentarios",
+     "permalink_url": "https://www.facebook.com/1329778983556382/posts/1385650677969212",
+     "status_type": "added_photos",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 1,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 34
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "104477896081970_1385650677969212/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 2
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "104477896081970_1385650677969212/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {
+           "like": 1
+          }
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "104477896081970_1385650677969212/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "104477896081970_1385640191303594",
+     "created_time": "2026-11-03T17:45:58+0000",
+     "message": "☀️ ¡La pretemporada se disfruta con algo rico!\n\nLlevate una caja de alfajores mixtos x 6, una de Havannets x 6 y una de alfajores Playas x 8 por $41.500. 🤎\n\nAntes $59.500. ¡Aprovechá esta promo!\n\n📍 Te esperamos en Av. Circunvalación esq. Alberdi.",
+     "permalink_url": "https://www.facebook.com/1329778983556382/posts/1385640191303594",
+     "status_type": "added_photos",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 0,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 28
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "104477896081970_1385640191303594/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 1
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "104477896081970_1385640191303594/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {}
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "104477896081970_1385640191303594/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "104477896081970_1385639424637004",
+     "created_time": "2026-11-03T17:45:23+0000",
+     "message": "Mamá te enseñó a compartir… pero con un Havanna, se hace lo que se puede. 🤎😂\n\n¡Feliz Día de la Madre! ☕🍫",
+     "permalink_url": "https://www.facebook.com/reel/2611087156029487/",
+     "status_type": "added_video",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 1,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 363
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "104477896081970_1385639424637004/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 4
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "104477896081970_1385639424637004/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {
+           "like": 1
+          }
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "104477896081970_1385639424637004/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    },
+    {
+     "id": "104477896081970_1385639054637041",
+     "created_time": "2026-11-03T17:45:13+0000",
+     "message": "Las Coronitas sabor Dubai ya llegaron a Havanna ✨\n\nUn detalle dulce para que el regalo de mamá sea todavía más especial 💚\n\nYa están disponibles en nuestro local.",
+     "permalink_url": "https://www.facebook.com/reel/1739370787170881/",
+     "status_type": "added_video",
+     "comments": {
+      "data": [],
+      "summary": {
+       "order": "chronological",
+       "total_count": 0,
+       "can_comment": false
+      }
+     },
+     "reactions": {
+      "data": [],
+      "summary": {
+       "total_count": 0,
+       "viewer_reaction": "NONE"
+      }
+     },
+     "estadisticas": {
+      "post_media_view": [
+       {
+        "name": "post_media_view",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 15
+         }
+        ],
+        "title": null,
+        "description": "Número de veces que se mostró en la pantalla de una persona la publicación de tu página. Las publicaciones incluyen estados, fotos, enlaces, videos y más.",
+        "id": "104477896081970_1385639054637041/insights/post_media_view/lifetime"
+       }
+      ],
+      "post_clicks": [
+       {
+        "name": "post_clicks",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": 0
+         }
+        ],
+        "title": "Lifetime Matched Audience Targeting Consumptions on Post",
+        "description": "Lifetime: The number of clicks anywhere in your post on News Feed from the user that matched the audience targeting on it. (Total Count)",
+        "id": "104477896081970_1385639054637041/insights/post_clicks/lifetime"
+       }
+      ],
+      "post_reactions_by_type_total": [
+       {
+        "name": "post_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+         {
+          "value": {}
+         }
+        ],
+        "title": "Lifetime Total post Reactions by Type.",
+        "description": "Lifetime: Total post reactions by type.",
+        "id": "104477896081970_1385639054637041/insights/post_reactions_by_type_total/lifetime"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "instagram": [
+  {
+   "id": "17841461293753493",
+   "perfil": {
+    "id": "17841461293753493",
+    "followers_count": 10567,
+    "follows_count": 75,
+    "media_count": 316,
+    "username": "havanna_lapampa"
+   },
+   "estadisticas": {
+    "reach": [
+     {
+      "id": "17841461293753493/insights/reach/day",
+      "name": "reach",
+      "period": "day",
+      "title": "Cuentas alcanzadas",
+      "description": "Número de cuentas únicas que vieron tu contenido al menos una vez, incluido el de los anuncios. El contenido incluye publicaciones, historias, reels, videos y videos en vivo. El alcance es diferente de las impresiones, que pueden incluir varias visualizaciones del contenido por parte de las mismas cuentas. Esta métrica es una estimación y está en desarrollo.",
+      "total_value": {
+       "value": 4588
+      },
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "views": [
+     {
+      "id": "17841461293753493/insights/views/day",
+      "name": "views",
+      "period": "day",
+      "title": "Visualizaciones",
+      "description": "Número de veces que se vio o se mostró tu contenido, incluidos reels, publicaciones e historias.",
+      "total_value": {
+       "value": 23236
+      },
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "total_interactions": [
+     {
+      "id": "17841461293753493/insights/total_interactions/day",
+      "name": "total_interactions",
+      "period": "day",
+      "title": "Interacciones con el contenido",
+      "description": "Número total de interacciones con tus publicaciones, historias, reels, videos y videos en vivo, incluidas las interacciones con contenido promocionado.",
+      "total_value": {
+       "value": 286
+      },
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "accounts_engaged": [
+     {
+      "id": "17841461293753493/insights/accounts_engaged/day",
+      "name": "accounts_engaged",
+      "period": "day",
+      "title": "Cuentas que interactuaron",
+      "description": "Número de cuentas que interactuaron con tu contenido, incluido el de los anuncios. El contenido incluye publicaciones, historias, reels, videos y videos en vivo. Las interacciones pueden incluir acciones como Me gusta, comentarios, respuestas o veces que se guardó o compartió el contenido. Estas métricas son una estimación y están en desarrollo.",
+      "total_value": {
+       "value": 135
+      },
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "likes": [
+     {
+      "id": "17841461293753493/insights/likes/day",
+      "name": "likes",
+      "period": "day",
+      "title": "Me gusta",
+      "description": "Número de Me gusta en tus publicaciones, reels y videos.",
+      "total_value": {
+       "value": 190
+      },
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "comments": [
+     {
+      "id": "17841461293753493/insights/comments/day",
+      "name": "comments",
+      "period": "day",
+      "title": "Comentarios",
+      "description": "Número de comentarios en tus publicaciones, reels, videos y videos en vivo.",
+      "total_value": {
+       "value": 8
+      },
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "shares": [
+     {
+      "id": "17841461293753493/insights/shares/day",
+      "name": "shares",
+      "period": "day",
+      "title": "Veces que se compartió",
+      "description": "Número de veces que se compartieron tus publicaciones, historias, reels, videos y videos en vivo.",
+      "total_value": {
+       "value": 38
+      },
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "saves": [
+     {
+      "id": "17841461293753493/insights/saves/day",
+      "name": "saves",
+      "period": "day",
+      "title": "Veces que se guardó",
+      "description": "Número de veces que se guardaron tus publicaciones, reels y videos.",
+      "total_value": {
+       "value": 6
+      },
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "profile_links_taps": [
+     {
+      "id": "17841461293753493/insights/profile_links_taps/day",
+      "name": "profile_links_taps",
+      "period": "day",
+      "title": "Toques en los enlaces del perfil",
+      "description": "Número de toques en la dirección del negocio y el botón de llamada a la acción, de correo electrónico y de texto.",
+      "total_value": {
+       "value": 9
+      },
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ],
+    "follows_and_unfollows": [
+     {
+      "id": "17841461293753493/insights/follows_and_unfollows/day",
+      "name": "follows_and_unfollows",
+      "period": "day",
+      "title": "Seguidores y personas que dejaron de seguirte",
+      "description": "Número de cuentas que empezaron a seguirte y el número de cuentas que dejaron de seguirte o que abandonaron Instagram en el período que seleccionaste.",
+      "total_value": {
+       "breakdowns": [
+        {
+         "dimension_keys": [
+          "follow_type"
+         ],
+         "results": [
+          {
+           "dimension_values": [
+            "FOLLOWER"
+           ],
+           "value": 30
+          },
+          {
+           "dimension_values": [
+            "NON_FOLLOWER"
+           ],
+           "value": 51
+          }
+         ]
+        }
+       ]
+      },
+      "tramo": "2026-11-01 a 2026-11-30"
+     }
+    ]
+   },
+   "publicaciones": [
+    {
+     "id": "18134016316836015",
+     "caption": "Muchos ya estaban preguntando 👀 ¡La estabas esperando y ya llegó a nuestro local!\n\nUna caja llena de esos sabores que hacen que las fiestas sean todavía más especiales. Para regalar, llevar a la mesa navideña o regalártela… ¿por qué no? 😉\n\n¿Qué trae? 🎁\n\nLa Caja Navideña Havanna viene con una selección de cosas ricas para disfrutar y compartir:\n\n🍞 Pan dulce con 40% de dulce de leche y chips de chocolate (600 g).\n🍫 Crocante andino con chocolate (100 g).\n🌰 Almendras con chocolate (100 g).\n💚 Pistachos con chocolate (100 g).\n🤎 6 alfajores mixtos.\n🍋 Una caja de galletitas de limón.\n🍫 Una caja de Havannets de tres chocolates.\n\nTodo lo que te gusta de Havanna, reunido en una sola caja. ¿Se te ocurre una mejor manera de empezar a disfrutar la Navidad? 🎄\n\n¡Ya está disponible en nuestro local! ¿Te vas a quedar sin la tuya?",
+     "comments_count": 0,
+     "like_count": 25,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgP7m1OGxXm/",
+     "timestamp": "2026-11-27T14:48:46+0000",
+     "estadisticas": {
+      "reach": [
+       {
+        "id": "18134016316836015/insights/reach/lifetime",
+        "name": "reach",
+        "period": "lifetime",
+        "title": "Cuentas alcanzadas",
+        "description": "Número de cuentas únicas que vieron este contenedor de secuencia al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias visualizaciones de tu contenedor de secuencia por parte de las mismas cuentas. Esta métrica es una estimación.",
+        "values": [
+         {
+          "value": 795
+         }
+        ]
+       }
+      ],
+      "views": [
+       {
+        "id": "18134016316836015/insights/views/lifetime",
+        "name": "views",
+        "period": "lifetime",
+        "title": "Visualizaciones",
+        "description": "Número de veces que se vio o se mostró tu publicación.",
+        "values": [
+         {
+          "value": 2313
+         }
+        ]
+       }
+      ],
+      "saved": [
+       {
+        "id": "18134016316836015/insights/saved/lifetime",
+        "name": "saved",
+        "period": "lifetime",
+        "title": "Veces que se guardó",
+        "description": "Número de veces que se guardó tu publicación.",
+        "values": [
+         {
+          "value": 1
+         }
+        ]
+       }
+      ],
+      "shares": [
+       {
+        "id": "18134016316836015/insights/shares/lifetime",
+        "name": "shares",
+        "period": "lifetime",
+        "title": "Veces compartido",
+        "description": "Número de veces que se compartió tu publicación.",
+        "values": [
+         {
+          "value": 3
+         }
+        ]
+       }
+      ],
+      "total_interactions": [
+       {
+        "id": "18134016316836015/insights/total_interactions/lifetime",
+        "name": "total_interactions",
+        "period": "lifetime",
+        "title": "Interacciones con la publicación",
+        "description": "Número de Me gusta y comentarios en tu publicación, y las veces que se guardó o compartió, menos el número de veces que las personas indicaron que ya no les gusta, la eliminaron de los elementos guardados o borraron comentarios.",
+        "values": [
+         {
+          "value": 29
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "18109375418203838",
+     "caption": "🎬 Si nuestro café fuera una novela, tendría charlas interminables, encuentros inesperados, algún que otro chisme y muchas pausas para disfrutar algo rico. ☕ \n\nCada visita tiene su propia historia.🫶\n\n¿Qué título le pondrías a esta novela?",
+     "comments_count": 8,
+     "like_count": 50,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgOIvpgT6nX/",
+     "timestamp": "2026-11-26T22:05:07+0000",
+     "estadisticas": {
+      "reach": [
+       {
+        "id": "18109375418203838/insights/reach/lifetime",
+        "name": "reach",
+        "period": "lifetime",
+        "title": "Cuentas alcanzadas",
+        "description": "Número de cuentas únicas que vieron este reel al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias reproducciones de los reels por parte de las mismas cuentas. Esta métrica es una estimación.",
+        "values": [
+         {
+          "value": 1870
+         }
+        ]
+       }
+      ],
+      "views": [
+       {
+        "id": "18109375418203838/insights/views/lifetime",
+        "name": "views",
+        "period": "lifetime",
+        "title": "Reproducciones",
+        "description": "Número de veces que se reprodujeron o se mostraron tus reels.",
+        "values": [
+         {
+          "value": 3142
+         }
+        ]
+       }
+      ],
+      "saved": [
+       {
+        "id": "18109375418203838/insights/saved/lifetime",
+        "name": "saved",
+        "period": "lifetime",
+        "title": "Veces que se guardó",
+        "description": "Número de veces que se guardó tu reel.",
+        "values": [
+         {
+          "value": 2
+         }
+        ]
+       }
+      ],
+      "shares": [
+       {
+        "id": "18109375418203838/insights/shares/lifetime",
+        "name": "shares",
+        "period": "lifetime",
+        "title": "Veces compartido",
+        "description": "Número de veces que se compartió tu reel.",
+        "values": [
+         {
+          "value": 16
+         }
+        ]
+       }
+      ],
+      "total_interactions": [
+       {
+        "id": "18109375418203838/insights/total_interactions/lifetime",
+        "name": "total_interactions",
+        "period": "lifetime",
+        "title": "Interacciones con reels",
+        "description": "Número de Me gusta y comentarios en tus reels, y las veces que se guardaron y compartieron, menos el número de veces que las personas indicaron que ya no les gustan, los eliminaron de los elementos guardados o borraron comentarios.",
+        "values": [
+         {
+          "value": 81
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "18118345454154381",
+     "caption": "Seguí el ritmo y dejate llevar por tu antojo. Un budín Havanna siempre es una buena idea. 🤎\n\n¿Cuál es tu antojo Havanna de hoy?",
+     "comments_count": 0,
+     "like_count": 18,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgDzWrbG458/",
+     "timestamp": "2026-11-22T21:45:02+0000",
+     "estadisticas": {
+      "reach": [
+       {
+        "id": "18118345454154381/insights/reach/lifetime",
+        "name": "reach",
+        "period": "lifetime",
+        "title": "Cuentas alcanzadas",
+        "description": "Número de cuentas únicas que vieron este contenedor de secuencia al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias visualizaciones de tu contenedor de secuencia por parte de las mismas cuentas. Esta métrica es una estimación.",
+        "values": [
+         {
+          "value": 1081
+         }
+        ]
+       }
+      ],
+      "views": [
+       {
+        "id": "18118345454154381/insights/views/lifetime",
+        "name": "views",
+        "period": "lifetime",
+        "title": "Visualizaciones",
+        "description": "Número de veces que se vio o se mostró tu publicación.",
+        "values": [
+         {
+          "value": 2859
+         }
+        ]
+       }
+      ],
+      "saved": [
+       {
+        "id": "18118345454154381/insights/saved/lifetime",
+        "name": "saved",
+        "period": "lifetime",
+        "title": "Veces que se guardó",
+        "description": "Número de veces que se guardó tu publicación.",
+        "values": [
+         {
+          "value": 2
+         }
+        ]
+       }
+      ],
+      "shares": [
+       {
+        "id": "18118345454154381/insights/shares/lifetime",
+        "name": "shares",
+        "period": "lifetime",
+        "title": "Veces compartido",
+        "description": "Número de veces que se compartió tu publicación.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "total_interactions": [
+       {
+        "id": "18118345454154381/insights/total_interactions/lifetime",
+        "name": "total_interactions",
+        "period": "lifetime",
+        "title": "Interacciones con la publicación",
+        "description": "Número de Me gusta y comentarios en tu publicación, y las veces que se guardó o compartió, menos el número de veces que las personas indicaron que ya no les gusta, la eliminaron de los elementos guardados o borraron comentarios.",
+        "values": [
+         {
+          "value": 20
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "18177926170459818",
+     "caption": "Hay cosas que son demasiado ricas como para explicarlas… y Havanna es una de ellas. 🤎\n\nCuando algo es tan rico, no importa el día, la hora ni la ocasión: siempre viene bien un gustito Havanna. ☕🍫\n\nLo bueno se disfruta, lo rico se comparte y Havanna se repite. 😉",
+     "comments_count": 0,
+     "like_count": 7,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DfvcYtcj3Lg/",
+     "timestamp": "2026-11-15T00:00:38+0000",
+     "estadisticas": {
+      "reach": [
+       {
+        "id": "18177926170459818/insights/reach/lifetime",
+        "name": "reach",
+        "period": "lifetime",
+        "title": "Cuentas alcanzadas",
+        "description": "Número de cuentas únicas que vieron este reel al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias reproducciones de los reels por parte de las mismas cuentas. Esta métrica es una estimación.",
+        "values": [
+         {
+          "value": 782
+         }
+        ]
+       }
+      ],
+      "views": [
+       {
+        "id": "18177926170459818/insights/views/lifetime",
+        "name": "views",
+        "period": "lifetime",
+        "title": "Reproducciones",
+        "description": "Número de veces que se reprodujeron o se mostraron tus reels.",
+        "values": [
+         {
+          "value": 1318
+         }
+        ]
+       }
+      ],
+      "saved": [
+       {
+        "id": "18177926170459818/insights/saved/lifetime",
+        "name": "saved",
+        "period": "lifetime",
+        "title": "Veces que se guardó",
+        "description": "Número de veces que se guardó tu reel.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "shares": [
+       {
+        "id": "18177926170459818/insights/shares/lifetime",
+        "name": "shares",
+        "period": "lifetime",
+        "title": "Veces compartido",
+        "description": "Número de veces que se compartió tu reel.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "total_interactions": [
+       {
+        "id": "18177926170459818/insights/total_interactions/lifetime",
+        "name": "total_interactions",
+        "period": "lifetime",
+        "title": "Interacciones con reels",
+        "description": "Número de Me gusta y comentarios en tus reels, y las veces que se guardaron y compartieron, menos el número de veces que las personas indicaron que ya no les gustan, los eliminaron de los elementos guardados o borraron comentarios.",
+        "values": [
+         {
+          "value": 8
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "18361780939223890",
+     "caption": "Todavía no hacemos magia… ✨ Pero sí sabemos cómo sacarte una sonrisa: con cosas ricas, un buen cafecito y esos sabores que siempre dan ganas de repetir. 🤎\n\n¿Ya sabés qué vas a elegir hoy?\n\nTe esperamos en Havanna. ☕",
+     "comments_count": 0,
+     "like_count": 14,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DfplCNlBac3/",
+     "timestamp": "2026-11-12T17:21:24+0000",
+     "estadisticas": {
+      "reach": [
+       {
+        "id": "18361780939223890/insights/reach/lifetime",
+        "name": "reach",
+        "period": "lifetime",
+        "title": "Cuentas alcanzadas",
+        "description": "Número de cuentas únicas que vieron este reel al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias reproducciones de los reels por parte de las mismas cuentas. Esta métrica es una estimación.",
+        "values": [
+         {
+          "value": 731
+         }
+        ]
+       }
+      ],
+      "views": [
+       {
+        "id": "18361780939223890/insights/views/lifetime",
+        "name": "views",
+        "period": "lifetime",
+        "title": "Reproducciones",
+        "description": "Número de veces que se reprodujeron o se mostraron tus reels.",
+        "values": [
+         {
+          "value": 1207
+         }
+        ]
+       }
+      ],
+      "saved": [
+       {
+        "id": "18361780939223890/insights/saved/lifetime",
+        "name": "saved",
+        "period": "lifetime",
+        "title": "Veces que se guardó",
+        "description": "Número de veces que se guardó tu reel.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "shares": [
+       {
+        "id": "18361780939223890/insights/shares/lifetime",
+        "name": "shares",
+        "period": "lifetime",
+        "title": "Veces compartido",
+        "description": "Número de veces que se compartió tu reel.",
+        "values": [
+         {
+          "value": 3
+         }
+        ]
+       }
+      ],
+      "total_interactions": [
+       {
+        "id": "18361780939223890/insights/total_interactions/lifetime",
+        "name": "total_interactions",
+        "period": "lifetime",
+        "title": "Interacciones con reels",
+        "description": "Número de Me gusta y comentarios en tus reels, y las veces que se guardaron y compartieron, menos el número de veces que las personas indicaron que ya no les gustan, los eliminaron de los elementos guardados o borraron comentarios.",
+        "values": [
+         {
+          "value": 17
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "18130000219855156",
+     "caption": "No sabemos qué tiene una caja Havanna, pero automáticamente te hace quedar mejor. 🤎\n\nUn poquito más lindo, un poquito más generoso y, definitivamente, alguien a quien todos quieren recibir. \n\n¿Ya tenés la tuya? 😉",
+     "comments_count": 0,
+     "like_count": 19,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dfa2BXwAiH1/",
+     "timestamp": "2026-11-07T00:00:38+0000",
+     "estadisticas": {
+      "reach": [
+       {
+        "id": "18130000219855156/insights/reach/lifetime",
+        "name": "reach",
+        "period": "lifetime",
+        "title": "Cuentas alcanzadas",
+        "description": "Número de cuentas únicas que vieron este reel al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias reproducciones de los reels por parte de las mismas cuentas. Esta métrica es una estimación.",
+        "values": [
+         {
+          "value": 987
+         }
+        ]
+       }
+      ],
+      "views": [
+       {
+        "id": "18130000219855156/insights/views/lifetime",
+        "name": "views",
+        "period": "lifetime",
+        "title": "Reproducciones",
+        "description": "Número de veces que se reprodujeron o se mostraron tus reels.",
+        "values": [
+         {
+          "value": 1701
+         }
+        ]
+       }
+      ],
+      "saved": [
+       {
+        "id": "18130000219855156/insights/saved/lifetime",
+        "name": "saved",
+        "period": "lifetime",
+        "title": "Veces que se guardó",
+        "description": "Número de veces que se guardó tu reel.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "shares": [
+       {
+        "id": "18130000219855156/insights/shares/lifetime",
+        "name": "shares",
+        "period": "lifetime",
+        "title": "Veces compartido",
+        "description": "Número de veces que se compartió tu reel.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "total_interactions": [
+       {
+        "id": "18130000219855156/insights/total_interactions/lifetime",
+        "name": "total_interactions",
+        "period": "lifetime",
+        "title": "Interacciones con reels",
+        "description": "Número de Me gusta y comentarios en tus reels, y las veces que se guardaron y compartieron, menos el número de veces que las personas indicaron que ya no les gustan, los eliminaron de los elementos guardados o borraron comentarios.",
+        "values": [
+         {
+          "value": 19
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "18094509563184447",
+     "caption": "Las mejores tardes son esas que se pasan sin apuro, con una buena charla, algo rico en la mesa y la compañía de quienes queremos. 🤎\n\nEn Havanna siempre hay un motivo para juntarse y disfrutar de esos pequeños momentos que hacen bien.\n\n¡Te esperamos para compartir una linda tarde! ☕",
+     "comments_count": 0,
+     "like_count": 8,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DfVsbq6lDke/",
+     "timestamp": "2026-11-05T00:00:33+0000",
+     "estadisticas": {
+      "reach": [
+       {
+        "id": "18094509563184447/insights/reach/lifetime",
+        "name": "reach",
+        "period": "lifetime",
+        "title": "Cuentas alcanzadas",
+        "description": "Número de cuentas únicas que vieron este reel al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias reproducciones de los reels por parte de las mismas cuentas. Esta métrica es una estimación.",
+        "values": [
+         {
+          "value": 439
+         }
+        ]
+       }
+      ],
+      "views": [
+       {
+        "id": "18094509563184447/insights/views/lifetime",
+        "name": "views",
+        "period": "lifetime",
+        "title": "Reproducciones",
+        "description": "Número de veces que se reprodujeron o se mostraron tus reels.",
+        "values": [
+         {
+          "value": 660
+         }
+        ]
+       }
+      ],
+      "saved": [
+       {
+        "id": "18094509563184447/insights/saved/lifetime",
+        "name": "saved",
+        "period": "lifetime",
+        "title": "Veces que se guardó",
+        "description": "Número de veces que se guardó tu reel.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "shares": [
+       {
+        "id": "18094509563184447/insights/shares/lifetime",
+        "name": "shares",
+        "period": "lifetime",
+        "title": "Veces compartido",
+        "description": "Número de veces que se compartió tu reel.",
+        "values": [
+         {
+          "value": 0
+         }
+        ]
+       }
+      ],
+      "total_interactions": [
+       {
+        "id": "18094509563184447/insights/total_interactions/lifetime",
+        "name": "total_interactions",
+        "period": "lifetime",
+        "title": "Interacciones con reels",
+        "description": "Número de Me gusta y comentarios en tus reels, y las veces que se guardaron y compartieron, menos el número de veces que las personas indicaron que ya no les gustan, los eliminaron de los elementos guardados o borraron comentarios.",
+        "values": [
+         {
+          "value": 8
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "anuncios": [
+  {
+   "id": "act_1669087713214682",
+   "name": "Agroenergia - Estaciones",
+   "currency": "ARS",
+   "account_status": 1,
+   "anuncios": []
+  },
+  {
+   "id": "act_521683199011492",
+   "name": "Havanna La Pampa",
+   "currency": "ARS",
+   "account_status": 1,
+   "anuncios": []
+  }
+ ],
+ "errores": []
+}
