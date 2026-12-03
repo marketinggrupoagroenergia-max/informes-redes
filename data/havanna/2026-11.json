@@ -1,7 +1,7 @@
 {
  "marca": "havanna",
  "mes": "2026-11",
- "extraido": "2026-12-02T12:51:58+00:00",
+ "extraido": "2026-12-03T02:10:54+00:00",
  "version_api": "v23.0",
  "facebook": [
   {
@@ -962,7 +962,7 @@
         "period": "lifetime",
         "values": [
          {
-          "value": 86
+          "value": 88
          }
         ],
         "title": null,
@@ -1437,7 +1437,7 @@
         "period": "lifetime",
         "values": [
          {
-          "value": 98
+          "value": 99
          }
         ],
         "title": null,
@@ -1887,9 +1887,9 @@
    "id": "17841461293753493",
    "perfil": {
     "id": "17841461293753493",
-    "followers_count": 10567,
-    "follows_count": 75,
-    "media_count": 316,
+    "followers_count": 10564,
+    "follows_count": 76,
+    "media_count": 317,
     "username": "havanna_lapampa"
    },
    "estadisticas": {
@@ -2064,7 +2064,7 @@
         "description": "Número de cuentas únicas que vieron este contenedor de secuencia al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias visualizaciones de tu contenedor de secuencia por parte de las mismas cuentas. Esta métrica es una estimación.",
         "values": [
          {
-          "value": 795
+          "value": 819
          }
         ]
        }
@@ -2078,7 +2078,7 @@
         "description": "Número de veces que se vio o se mostró tu publicación.",
         "values": [
          {
-          "value": 2313
+          "value": 2392
          }
         ]
        }
@@ -2131,7 +2131,7 @@
      "id": "18109375418203838",
      "caption": "🎬 Si nuestro café fuera una novela, tendría charlas interminables, encuentros inesperados, algún que otro chisme y muchas pausas para disfrutar algo rico. ☕ \n\nCada visita tiene su propia historia.🫶\n\n¿Qué título le pondrías a esta novela?",
      "comments_count": 8,
-     "like_count": 50,
+     "like_count": 52,
      "media_product_type": "REELS",
      "media_type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DgOIvpgT6nX/",
@@ -2146,7 +2146,7 @@
         "description": "Número de cuentas únicas que vieron este reel al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias reproducciones de los reels por parte de las mismas cuentas. Esta métrica es una estimación.",
         "values": [
          {
-          "value": 1870
+          "value": 1885
          }
         ]
        }
@@ -2160,7 +2160,7 @@
         "description": "Número de veces que se reprodujeron o se mostraron tus reels.",
         "values": [
          {
-          "value": 3142
+          "value": 3191
          }
         ]
        }
@@ -2202,7 +2202,7 @@
         "description": "Número de Me gusta y comentarios en tus reels, y las veces que se guardaron y compartieron, menos el número de veces que las personas indicaron que ya no les gustan, los eliminaron de los elementos guardados o borraron comentarios.",
         "values": [
          {
-          "value": 81
+          "value": 83
          }
         ]
        }
@@ -2211,9 +2211,9 @@
     },
     {
      "id": "18118345454154381",
-     "caption": "Seguí el ritmo y dejate llevar por tu antojo. Un budín Havanna siempre es una buena idea. 🤎\n\n¿Cuál es tu antojo Havanna de hoy?",
+     "caption": "Seguí el ritmo y dejate llevar por tu antojo. Los productos Havanna siempre son una buena idea. 🤎\n\n¿Cuál es tu antojo Havanna de hoy?",
      "comments_count": 0,
-     "like_count": 18,
+     "like_count": 19,
      "media_product_type": "FEED",
      "media_type": "CAROUSEL_ALBUM",
      "permalink": "https://www.instagram.com/p/DgDzWrbG458/",
@@ -2228,7 +2228,7 @@
         "description": "Número de cuentas únicas que vieron este contenedor de secuencia al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias visualizaciones de tu contenedor de secuencia por parte de las mismas cuentas. Esta métrica es una estimación.",
         "values": [
          {
-          "value": 1081
+          "value": 1095
          }
         ]
        }
@@ -2242,7 +2242,7 @@
         "description": "Número de veces que se vio o se mostró tu publicación.",
         "values": [
          {
-          "value": 2859
+          "value": 2877
          }
         ]
        }
@@ -2284,7 +2284,7 @@
         "description": "Número de Me gusta y comentarios en tu publicación, y las veces que se guardó o compartió, menos el número de veces que las personas indicaron que ya no les gusta, la eliminaron de los elementos guardados o borraron comentarios.",
         "values": [
          {
-          "value": 20
+          "value": 21
          }
         ]
        }
@@ -2310,7 +2310,7 @@
         "description": "Número de cuentas únicas que vieron este reel al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias reproducciones de los reels por parte de las mismas cuentas. Esta métrica es una estimación.",
         "values": [
          {
-          "value": 782
+          "value": 788
          }
         ]
        }
@@ -2324,7 +2324,7 @@
         "description": "Número de veces que se reprodujeron o se mostraron tus reels.",
         "values": [
          {
-          "value": 1318
+          "value": 1325
          }
         ]
        }
@@ -2377,7 +2377,7 @@
      "id": "18361780939223890",
      "caption": "Todavía no hacemos magia… ✨ Pero sí sabemos cómo sacarte una sonrisa: con cosas ricas, un buen cafecito y esos sabores que siempre dan ganas de repetir. 🤎\n\n¿Ya sabés qué vas a elegir hoy?\n\nTe esperamos en Havanna. ☕",
      "comments_count": 0,
-     "like_count": 14,
+     "like_count": 15,
      "media_product_type": "REELS",
      "media_type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfplCNlBac3/",
@@ -2392,7 +2392,7 @@
         "description": "Número de cuentas únicas que vieron este reel al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias reproducciones de los reels por parte de las mismas cuentas. Esta métrica es una estimación.",
         "values": [
          {
-          "value": 731
+          "value": 736
          }
         ]
        }
@@ -2406,7 +2406,7 @@
         "description": "Número de veces que se reprodujeron o se mostraron tus reels.",
         "values": [
          {
-          "value": 1207
+          "value": 1212
          }
         ]
        }
@@ -2448,7 +2448,7 @@
         "description": "Número de Me gusta y comentarios en tus reels, y las veces que se guardaron y compartieron, menos el número de veces que las personas indicaron que ya no les gustan, los eliminaron de los elementos guardados o borraron comentarios.",
         "values": [
          {
-          "value": 17
+          "value": 18
          }
         ]
        }
@@ -2474,7 +2474,7 @@
         "description": "Número de cuentas únicas que vieron este reel al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias reproducciones de los reels por parte de las mismas cuentas. Esta métrica es una estimación.",
         "values": [
          {
-          "value": 987
+          "value": 988
          }
         ]
        }
@@ -2488,7 +2488,7 @@
         "description": "Número de veces que se reprodujeron o se mostraron tus reels.",
         "values": [
          {
-          "value": 1701
+          "value": 1704
          }
         ]
        }
@@ -2541,7 +2541,7 @@
      "id": "18094509563184447",
      "caption": "Las mejores tardes son esas que se pasan sin apuro, con una buena charla, algo rico en la mesa y la compañía de quienes queremos. 🤎\n\nEn Havanna siempre hay un motivo para juntarse y disfrutar de esos pequeños momentos que hacen bien.\n\n¡Te esperamos para compartir una linda tarde! ☕",
      "comments_count": 0,
-     "like_count": 8,
+     "like_count": 9,
      "media_product_type": "REELS",
      "media_type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfVsbq6lDke/",
@@ -2556,7 +2556,7 @@
         "description": "Número de cuentas únicas que vieron este reel al menos una vez. El alcance es diferente de las impresiones, que pueden incluir varias reproducciones de los reels por parte de las mismas cuentas. Esta métrica es una estimación.",
         "values": [
          {
-          "value": 439
+          "value": 441
          }
         ]
        }
@@ -2570,7 +2570,7 @@
         "description": "Número de veces que se reprodujeron o se mostraron tus reels.",
         "values": [
          {
-          "value": 660
+          "value": 664
          }
         ]
        }
@@ -2612,7 +2612,7 @@
         "description": "Número de Me gusta y comentarios en tus reels, y las veces que se guardaron y compartieron, menos el número de veces que las personas indicaron que ya no les gustan, los eliminaron de los elementos guardados o borraron comentarios.",
         "values": [
          {
-          "value": 8
+          "value": 9
          }
         ]
        }
